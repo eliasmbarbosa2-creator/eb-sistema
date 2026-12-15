@@ -12,6 +12,6 @@ export async function dadosEditor() {
   return {
     clientes: cl.data ?? [],
     materiais: (mt.data ?? []).map((m) => ({ ...m, quantidade: num(m.quantidade), custo: num(m.custo), preco: num(m.preco) })),
-    empresa: em.data ?? { nome: 'EB Instalações Elétricas', responsavel: '', registro: '', telefone: '', email: '', cidade: '' },
+    empresa: em.data ?? { nome: 'EB Energia', responsavel: '', registro: '', telefone: '', email: '', cidade: '' },
   };
 }

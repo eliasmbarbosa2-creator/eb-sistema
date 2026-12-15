@@ -3,11 +3,11 @@ export const POSTS = [
   {
     pasta: '01-apresentacao',
     slides: [
-      { tipo: 'capa', logo: true, kicker: 'Prazer!', titulo: 'Somos a **EB**\nInstalações\nElétricas', tam: 118,
-        sub: 'Projetos elétricos, quadros de comando e instalações feitas com segurança e dentro da norma.',
+      { tipo: 'capa', logo: true, kicker: 'Prazer!', titulo: 'Eu sou o\n**Elias Barbosa**', tam: 118,
+        sub: 'Técnico em Eletrotécnica e fundador da EB Energia. O "EB" vem do meu nome: quem responde pelo seu serviço sou eu.',
         tags: ['Residencial', 'Comercial', 'Industrial'] },
       { tipo: 'cards', kicker: 'O que fazemos', titulo: 'Do projeto à\n**execução**', tam: 100, cards: [
-        { icone: 'prj', titulo: 'Projetos elétricos', texto: 'Dimensionamento, aumento de carga e documentação para a concessionária.' },
+        { icone: 'prj', titulo: 'Projetos elétricos', texto: 'Quadro de cargas, divisão de circuitos e dimensionamento de cabos e disjuntores.' },
         { icone: 'qdc', titulo: 'Quadros de comando', texto: 'Montagem de painéis e partida de motores para comércio e indústria.' },
         { icone: 'ins', titulo: 'Instalações e reformas', texto: 'Troca de quadro, tomadas, chuveiros, iluminação e circuitos novos.' },
       ] },
@@ -73,7 +73,7 @@ export const POSTS = [
   {
     pasta: '06-modelo-antes-e-depois',
     slides: [
-      { tipo: 'lado', titulo: 'Troca de **quadro**', texto: 'Residência · circuitos separados, DR e identificação', local: 'Cidade – UF' },
+      { tipo: 'lado', titulo: 'Troca de **quadro**', texto: 'Residência · circuitos separados, DR e identificação', local: 'Santa Luzia – MG' },
       { tipo: 'foto', arquivo: 'antes.jpg', selo: 'antes', titulo: 'Como estava', texto: 'Fios soltos, sem DR e sem identificação dos circuitos.' },
       { tipo: 'foto', arquivo: 'depois.jpg', selo: 'depois', titulo: 'Como ficou', texto: 'Quadro novo, organizado, com DR, DPS e circuitos etiquetados.' },
       { tipo: 'lista', kicker: 'O que foi feito', titulo: 'Serviço\n**executado**', tam: 96, itens: [
@@ -89,8 +89,8 @@ export const POSTS = [
     // Molduras com a área da foto transparente: para montar no Canva com fotos novas.
     pasta: '07-molduras-antes-e-depois',
     slides: [
-      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'antes', titulo: '', texto: '', local: 'Cidade – UF' },
-      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'depois', titulo: '', texto: '', local: 'Cidade – UF' },
+      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'antes', titulo: '', texto: '', local: 'Santa Luzia – MG' },
+      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'depois', titulo: '', texto: '', local: 'Santa Luzia – MG' },
     ],
   },
 ];

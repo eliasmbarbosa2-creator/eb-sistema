@@ -1,39 +1,47 @@
-# Instagram da EB: legendas, hashtags e calendário
+# Instagram da EB Energia: legendas, hashtags e calendário
 
-> **Atenção:** o nome da empresa e o calendário serão refeitos quando o nome novo for escolhido. Nada aqui menciona CFT ou TRT até o registro no CRT-MG sair.
+Nada aqui menciona CFT ou TRT: isso só entra depois do registro no CRT-MG.
 
-As artes estão em `instagram/posts/` (posts 1080×1350) e `instagram/destaques/` (capas 1080×1920 e foto de perfil).
-Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node instagram/gerar/gerar.mjs`.
+- Posts (1080×1350): `instagram/posts/`
+- Capas dos destaques (1080×1920): `instagram/destaques/`
+- Logo e fotos de perfil: `instagram/marca/`
+  - `perfil-fundo-escuro.png` e `perfil-fundo-claro.png`: foto de perfil (a logo cabe inteira no círculo)
+  - `logo-eb-energia-clara.png` (para fundo escuro) e `logo-eb-energia-escura.png` (para fundo claro): sem fundo, para cartão, uniforme, adesivo etc.
 
-> Troque **#SuaCidade** pelo nome da sua cidade sem espaço e sem acento (ex.: #SaoJose, #Campinas). Hashtag com a cidade é a que mais traz cliente de verdade.
+Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node instagram/gerar/gerar.mjs` (a logo: `node instagram/gerar/logo.mjs`).
 
-## Antes do primeiro post
+## Arrumar o perfil
 
-**Sugestões de @** (escolha a que estiver livre): `@eb.instalacoeseletricas` · `@ebinstalacoes` · `@eb.eletrica` · `@ebinstalacoes.eletricas`
-
-1. Crie a conta e mude para **Conta profissional → Empresa** (Configurações → Tipo de conta). Categoria: *Eletricista* ou *Serviço de eletricidade*.
-2. **Foto de perfil:** `destaques/foto-de-perfil.png`.
-3. **Nome:** `EB Instalações Elétricas | Eletricista` (o campo nome também entra na busca).
-4. **Bio** (até 150 caracteres):
+1. **Nome de usuário** (Editar perfil): tente `ebenergia`, `eb.energia`, `ebenergia.oficial` ou `ebenergia.mg`.
+2. **Nome:** `EB Energia | Elias Barbosa` (o campo nome também entra na busca).
+3. **Categoria:** *Eletricista* ou *Serviço de eletricidade*. Tire o "Perfil gerado por IA", se foi marcado.
+4. **Foto de perfil:** `marca/perfil-fundo-escuro.png` (combina com as artes) ou `marca/perfil-fundo-claro.png`.
+5. **Bio** (até 150 caracteres):
    ```
-   ⚡ Projetos elétricos, quadros de comando e instalações
+   ⚡ Elias Barbosa · Técnico em Eletrotécnica
    🏠 Residencial · 🏪 Comercial · 🏭 Industrial
    📍 Santa Luzia – MG · Atendo todo o estado
    👇 Peça seu orçamento
    ```
-5. **Link:** `https://eb-instalacoes-eletrica.vercel.app` e botão de contato **WhatsApp**.
-6. **Destaques:** poste cada capa (`destaques/destaque-*.png`) como story, adicione ao destaque e escolha a capa. Nomes: *Trabalhos*, *Quadros*, *Dicas*, *Orçamento* (nomes curtos aparecem inteiros).
-7. No sistema: **Dados da empresa → Instagram** → escreva o @ e salve. Pronto, aparece no site.
+6. **Link:** `https://eb-instalacoes-eletrica.vercel.app` (sem o `/%23` no fim) e botão de contato **WhatsApp**.
+7. **Endereço:** se for a sua casa, mostre só a cidade.
+8. **Destaques:** poste cada capa (`destaques/destaque-*.png`) como story, adicione ao destaque e escolha a capa. Nomes: *Trabalhos*, *Quadros*, *Dicas*, *Orçamento*.
+9. Apague ou arquive o post antigo com a logo "Instalações Elétricas".
+10. No sistema: **Dados da empresa** → Nome `EB Energia`, Instagram com o @ novo → Salvar.
+
+Hashtags locais usadas nas legendas: #SantaLuziaMG #EletricistaSantaLuzia #EletricistaBH #RegiaoMetropolitanaBH.
 
 ---
 
 ## Post 1 · Apresentação (carrossel, 3 artes) — `posts/01-apresentacao`
 
 ```
-Prazer, somos a EB Instalações Elétricas! ⚡
+Prazer, eu sou o Elias Barbosa, técnico em eletrotécnica e fundador da EB Energia! ⚡
 
-Sou técnico em eletrotécnica e trabalho com:
-🔹 Projetos elétricos e aumento de carga
+O "EB" vem do meu nome: quem responde pelo seu serviço sou eu.
+
+Trabalho com:
+🔹 Projetos elétricos: quadro de cargas e divisão de circuitos
 🔹 Quadros de comando e partida de motores
 🔹 Instalações e reformas: troca de quadro, tomadas, chuveiros e iluminação
 
@@ -43,7 +51,7 @@ Por aqui vou mostrar trabalhos reais e dicas para deixar a sua instalação mais
 
 📲 Orçamento pelo WhatsApp ou pelo site: link na bio.
 
-#EletricistaSuaCidade #SuaCidade #InstalacoesEletricas #Eletricista #ProjetoEletrico #QuadroDeComando #Eletrotecnica #SegurancaEletrica
+#EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #InstalacoesEletricas #Eletricista #ProjetoEletrico #QuadroDeComando #Eletrotecnica #SegurancaEletrica
 ```
 
 ## Post 2 · Como funciona o atendimento (carrossel, 6 artes) — `posts/02-como-funciona-o-atendimento`
@@ -58,7 +66,7 @@ Como funciona o atendimento da EB? Simples, em 4 etapas 👇
 
 Retorno em até 1 dia útil. Link na bio 📲
 
-#EletricistaSuaCidade #SuaCidade #OrcamentoEletrico #Eletricista #InstalacaoEletrica #ReformaEletrica
+#EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #OrcamentoEletrico #Eletricista #InstalacaoEletrica #ReformaEletrica
 ```
 
 ## Post 3 · Dica: DR no quadro (carrossel, 7 artes) — `posts/03-dicas-dr-no-quadro`
@@ -77,7 +85,7 @@ O DR (Dispositivo Diferencial Residual) é o equipamento que protege as PESSOAS 
 Salve este post 🔖 e mande para quem precisa ver.
 Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 
-#DR #DispositivoDR #NBR5410 #SegurancaEletrica #ChoqueEletrico #QuadroDeDistribuicao #EletricistaSuaCidade #SuaCidade #DicaDeEletricista
+#DR #DispositivoDR #NBR5410 #SegurancaEletrica #ChoqueEletrico #QuadroDeDistribuicao #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #DicaDeEletricista
 ```
 
 ## Post 4 · Dica: instalação sobrecarregada (carrossel, 6 artes) — `posts/04-dicas-instalacao-sobrecarregada`
@@ -96,7 +104,7 @@ Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 
 Reconheceu algum sinal? Faça uma avaliação antes que vire problema. Link na bio 📲
 
-#SobrecargaEletrica #SegurancaEletrica #Disjuntor #InstalacaoEletrica #CurtoCircuito #EletricistaSuaCidade #SuaCidade #DicaDeEletricista
+#SobrecargaEletrica #SegurancaEletrica #Disjuntor #InstalacaoEletrica #CurtoCircuito #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #DicaDeEletricista
 ```
 
 ## Post 5 · Dica: o que é TRT — **SÓ DEPOIS DO REGISTRO NO CRT-MG**
@@ -111,14 +119,14 @@ TRT é o Termo de Responsabilidade Técnica: o documento em que o técnico regis
 É como a ART dos engenheiros, só que emitida pelo técnico industrial, no Sistema CFT/CRTs.
 
 Quando faz diferença:
-🔹 Projetos elétricos e aumento de carga
+🔹 Projetos elétricos: quadro de cargas e divisão de circuitos
 🔹 Montagem de quadros e painéis de comando
 🔹 Laudos, vistorias e manutenções
 🔹 Quando a concessionária, a prefeitura, o condomínio ou a seguradora pedem
 
 Na EB, os serviços saem com TRT. Você sabe exatamente quem responde pelo trabalho.
 
-#TRT #CFT #TecnicoEmEletrotecnica #ProjetoEletrico #ResponsabilidadeTecnica #EletricistaSuaCidade #SuaCidade
+#TRT #CFT #TecnicoEmEletrotecnica #ProjetoEletrico #ResponsabilidadeTecnica #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH
 ```
 
 ## Post 6 · Antes e depois (modelo) — `posts/06-modelo-antes-e-depois`
@@ -130,7 +138,7 @@ As artes 02 e 03 estão com o espaço da foto vazio. Duas formas de usar:
 Dica de foto: mesmo ângulo e mesma distância no antes e no depois, celular em pé, quadro inteiro aparecendo, sem flash estourado.
 
 ```
-Antes e depois ⚡ Troca de quadro em [bairro], [cidade].
+Antes e depois ⚡ Troca de quadro em [bairro], Santa Luzia.
 
 Como estava: [fios soltos, sem DR, sem identificação…]
 Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
@@ -143,34 +151,31 @@ Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
 Arraste para ver o resultado 👉
 Quer o mesmo na sua casa ou empresa? Orçamento pelo link da bio.
 
-#AntesEDepois #QuadroDeDistribuicao #QuadroEletrico #EletricistaSuaCidade #SuaCidade #InstalacoesEletricas
+#AntesEDepois #QuadroDeDistribuicao #QuadroEletrico #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #InstalacoesEletricas
 ```
 
 Peça licença ao cliente antes de postar e não mostre número da casa, placa de carro ou rosto.
 
 ---
 
-## Calendário do primeiro mês (dezembro de 2026)
+## Calendário do primeiro mês (17/12/2026 a 14/01/2027)
 
 Ritmo: **2 posts por semana (terça e quinta, por volta das 19h)** + stories 3 vezes por semana. É melhor manter esse ritmo o mês inteiro do que postar muito na primeira semana e parar.
 
 | Data | O que postar | Observação |
 |---|---|---|
-| até 30/11 | Criar a conta, foto, bio, link e os 4 destaques | Ver "Antes do primeiro post" |
-| **Ter 01/12** | **Post 1 Apresentação** + **Post 2 Como funciona** | Os dois no mesmo dia: quem entrar no perfil já entende o que você faz. Story: "Chegamos no Instagram!" |
-| Qua 02/12 | Story | Divulgue o @ no status do WhatsApp e nos grupos do bairro |
-| **Qui 03/12** | **Post 3 DR no quadro** | Story com enquete: "Seu quadro tem DR? Sim / Não sei" |
-| Sáb 05/12 | Story | Foto de um serviço da semana (bastidores) → destaque *Trabalhos* |
-| **Ter 08/12** | **Antes e depois nº 1** | Com fotos reais de um trabalho seu |
-| **Qui 10/12** | **Post 4 Sobrecarga** | Story: caixa de perguntas "Dúvida sobre elétrica? Pergunte" |
-| Sáb 12/12 | Story | Responder as perguntas da caixinha → destaque *Dicas* |
-| **Ter 15/12** | **Reels curto (15–30 s):** apertando o botão "T" do DR | Gravado com o celular em pé. Legenda: "Você testa o DR da sua casa? Deveria, todo mês." |
-| **Qui 17/12** | **Antes e depois** com outro trabalho | O post do TRT fica para depois do registro no CRT |
-| Sáb 19/12 | Story | Quadro de comando em montagem → destaque *Quadros* |
+| até 16/12 | Arrumar o perfil (nome, @, foto, bio, link, destaques) | Ver "Arrumar o perfil" |
+| **Qui 17/12** | **Post 1 Apresentação** + **Post 2 Como funciona** | Os dois no mesmo dia: quem entrar no perfil já entende o que você faz. Story: "Chegamos no Instagram!" |
+| Sex 18/12 | Story | Divulgue o @ no status do WhatsApp e nos grupos do bairro |
 | **Ter 22/12** | **Dica de Natal: pisca-pisca e extensões** | Foto de um benjamim cheio ou reels. Legenda abaixo |
 | Qui 24/12 | Story de boas festas | Sem post no feed |
-| **Ter 29/12** | **Antes e depois nº 2** (de preferência um quadro de comando) | |
+| **Ter 29/12** | **Post 3 DR no quadro** | Story com enquete: "Seu quadro tem DR? Sim / Não sei" |
 | Qui 31/12 | Story de feliz ano novo + "agenda de janeiro aberta" | Link para o orçamento |
+| **Ter 05/01** | **Antes e depois nº 1** | Com fotos reais de um trabalho seu |
+| **Qui 07/01** | **Post 4 Sobrecarga** | Verão = ar-condicionado e ventilador ligados: tema certo na hora certa. Story: caixa de perguntas |
+| Sáb 09/01 | Story | Responder as perguntas da caixinha → destaque *Dicas* |
+| **Ter 12/01** | **Reels curto (15–30 s):** apertando o botão "T" do DR | Celular em pé. Legenda: "Você testa o DR da sua casa? Deveria, todo mês." |
+| **Qui 14/01** | **Antes e depois nº 2** (de preferência um quadro de comando) | Story: bastidores → destaque *Quadros* |
 
 Legenda da dica de Natal (22/12):
 ```
@@ -184,7 +189,7 @@ Pisca-pisca, árvore e luzes na varanda? 🎄 Cuidado com a sobrecarga!
 
 Boas festas com segurança! ⚡
 
-#NatalSeguro #PiscaPisca #SegurancaEletrica #EletricistaSuaCidade #SuaCidade
+#NatalSeguro #PiscaPisca #SegurancaEletrica #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH
 ```
 
 ### Rotina rápida

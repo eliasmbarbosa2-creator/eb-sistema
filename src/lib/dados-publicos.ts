@@ -8,7 +8,7 @@ export type Empresa = {
 };
 
 export const EMPRESA_PADRAO: Empresa = {
-  nome: 'EB Instalações Elétricas', responsavel: '', registro: 'Técnico em Eletrotécnica', telefone: '', email: '', cidade: '', regiao: '', instagram: '',
+  nome: 'EB Energia', responsavel: '', registro: 'Técnico em Eletrotécnica', telefone: '', email: '', cidade: '', regiao: '', instagram: '',
 };
 
 export async function carregarSitePublico(): Promise<{ empresa: Empresa; conteudo: ConteudoSite }> {

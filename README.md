@@ -1,4 +1,4 @@
-# EB Instalações Elétricas — Site e Sistema
+# EB Energia — Site e Sistema
 
 Site público + sistema de gestão (clientes, orçamentos, serviços, financeiro, estoque e conteúdo do site).
 
@@ -94,6 +94,10 @@ No **Supabase → SQL Editor** (modo *Database*), rode `supabase/migrations/0008
 1. No **Supabase → SQL Editor** (modo *Database*), rode `supabase/migrations/0009_instagram.sql`.
 2. No sistema, em **Dados da empresa**, preencha o campo **Instagram** (só o @, ex.: `@ebinstalacoes`) e salve.
 3. O ícone com o link aparece no rodapé e na seção de contato do site. Campo vazio = nada aparece.
+
+### 12. Nome novo: EB Energia
+1. No sistema, em **Dados da empresa**, troque o **Nome da empresa** para `EB Energia` e salve. O site e as propostas usam esse nome.
+2. A logo do site (`public/marca/logo.png` e `logo-claro.png`) já é a da EB Energia. Para gerar de novo: `node instagram/gerar/logo.mjs`.
 
 ## Desenvolvimento local
 

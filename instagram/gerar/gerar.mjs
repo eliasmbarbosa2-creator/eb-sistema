@@ -138,8 +138,8 @@ h1 em,h2 em,p em,li em,.aviso em,.cta-box em{font-style:normal;color:var(--ac2)}
 .perfil img{width:600px}
 `;
 
-const topo = (i, n) => `<div class="topo"><div class="m"><img src="${MARCA}">EB Instalações Elétricas</div>${n > 1 ? `<div class="pag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>` : ''}</div>`;
-const rodape = (ultimo) => `<div class="rodape"><span>Técnico em Eletrotécnica · <b>Instalações conforme a NBR 5410</b></span>${ultimo ? '<span class="seta">Link na bio ↗</span>' : `<span class="seta">Arraste ${svg('setas', 34, 2.2).replace('M4 9h13l-3-3M20 15H7l3 3', 'M4 12h15M14 6l6 6-6 6')}</span>`}</div>`;
+const topo = (i, n) => `<div class="topo"><div class="m"><img src="${MARCA}">EB Energia</div>${n > 1 ? `<div class="pag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>` : ''}</div>`;
+const rodape = (ultimo) => `<div class="rodape"><span><b>Elias Barbosa</b> · Técnico em Eletrotécnica</span>${ultimo ? '<span class="seta">Link na bio ↗</span>' : `<span class="seta">Arraste ${svg('setas', 34, 2.2).replace('M4 9h13l-3-3M20 15H7l3 3', 'M4 12h15M14 6l6 6-6 6')}</span>`}</div>`;
 
 function slide(sl, i, n) {
   const ultimo = i === n;
@@ -148,7 +148,7 @@ function slide(sl, i, n) {
   const k = sl.kicker ? `<div class="kicker">${esc(sl.kicker)}</div>` : '';
   switch (sl.tipo) {
     case 'capa':
-      return base(`${sl.logo ? `<img src="${LOGO}" style="width:300px;margin-bottom:56px">` : ''}${k}<h1 style="${sl.tam ? `font-size:${sl.tam}px` : ''}">${rico(sl.titulo)}</h1>${sl.sub ? `<p class="sub">${rico(sl.sub)}</p>` : ''}${sl.tags ? `<div class="tags">${sl.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div>` : ''}`,
+      return base(`${sl.logo ? `<img src="${LOGO}" style="width:320px;margin-bottom:56px">` : ''}${k}<h1 style="${sl.tam ? `font-size:${sl.tam}px` : ''}">${rico(sl.titulo)}</h1>${sl.sub ? `<p class="sub">${rico(sl.sub)}</p>` : ''}${sl.tags ? `<div class="tags">${sl.tags.map((t) => `<span>${esc(t)}</span>`).join('')}</div>` : ''}`,
         RAIO('raio-bg'));
     case 'texto':
       return base(`${sl.icone ? `<div style="color:var(--ac2);margin-bottom:30px">${svg(sl.icone, 110, 1.5)}</div>` : ''}${k}<h2>${rico(sl.titulo)}</h2>${sl.paras.map((p) => `<p class="txt">${rico(p)}</p>`).join('')}${sl.aviso ? `<div class="aviso">${svg('alerta', 54, 1.9)}<span>${rico(sl.aviso)}</span></div>` : ''}`);
@@ -169,14 +169,14 @@ function slide(sl, i, n) {
       return `<div class="s ${sl.recorte ? 'recorte' : ''}" style="padding:0"><div class="foto ${f ? '' : 'vazio'}" style="${f ? `background-image:url('${f}')` : ''}">${f ? '' : `<div class="ph">${svg('camera', 130, 1.3)}<span>Foto ${sl.selo === 'antes' ? 'do antes' : 'do depois'}<br>(vertical, 4:5)</span></div>`}</div>
         <div class="selo ${sl.selo}">${sl.selo}</div><img class="marca-f" src="${MARCA}">
         <div class="legenda-f">${sl.titulo ? `<h2>${rico(sl.titulo)}</h2>` : ''}${sl.texto ? `<p>${rico(sl.texto)}</p>` : ''}</div>
-        <div class="faixa"><span><b>EB Instalações Elétricas</b> · ${esc(sl.local ?? 'Cidade – UF')}</span><span class="seta">${i === n ? 'Link na bio ↗' : 'Arraste →'}</span></div></div>`;
+        <div class="faixa"><span><b>EB Energia</b> · ${esc(sl.local ?? 'Santa Luzia – MG')}</span><span class="seta">${i === n ? 'Link na bio ↗' : 'Arraste →'}</span></div></div>`;
     }
     case 'lado': {
       const a = FOTO('antes.jpg'), d = FOTO('depois.jpg');
       const caixa = (f, t) => `<div style="${f ? `background-image:url('${f}')` : 'background:repeating-linear-gradient(45deg,#16232633 0 22px,#1d2c3033 22px 44px),#121C1F'}">${f ? '' : `<div class="foto"><div class="ph" style="font-size:32px">${svg('camera', 90, 1.3)}<span>Foto do ${t}</span></div></div>`}<div class="selo ${t}">${t}</div></div>`;
       return `<div class="s" style="padding:0"><div class="split">${caixa(a, 'antes')}${caixa(d, 'depois')}</div>
         <div class="legenda-f" style="bottom:150px"><h2>${rico(sl.titulo)}</h2><p>${rico(sl.texto)}</p></div>
-        <div class="faixa"><span><b>EB Instalações Elétricas</b> · ${esc(sl.local ?? 'Cidade – UF')}</span><span class="seta">Arraste →</span></div></div>`;
+        <div class="faixa"><span><b>EB Energia</b> · ${esc(sl.local ?? 'Santa Luzia – MG')}</span><span class="seta">Arraste →</span></div></div>`;
     }
     default: throw new Error('tipo desconhecido ' + sl.tipo);
   }
@@ -207,6 +207,5 @@ for (const post of POSTS) {
 }
 const dd = join(SAIDA, 'destaques'); mkdirSync(dd, { recursive: true });
 for (const d of DESTAQUES) await foto(pagina(`<div class="dest"><div class="anel">${svg(d.icone, 330, 1.4)}</div></div>`, 1080, 1920), join(dd, `${d.arquivo}.png`), 1080, 1920);
-await foto(pagina(`<div class="perfil"><img src="${LOGO}"></div>`, 1080, 1080), join(dd, 'foto-de-perfil.png'), 1080, 1080);
 console.log('ok destaques');
 await browser.close();

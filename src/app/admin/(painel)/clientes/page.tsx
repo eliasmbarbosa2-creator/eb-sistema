@@ -38,7 +38,7 @@ export default async function Clientes({ searchParams }: { searchParams: Promise
       </div>
       {lista.length === 0
         ? <div className="card"><p className="sub">{todos.length === 0 ? 'Nenhum pedido ainda. Os pedidos feitos pelo formulário do site aparecem aqui automaticamente.' : 'Nenhum cliente neste status.'}</p></div>
-        : <ListaClientes lista={lista} resumo={resumo} empresa={emp ?? { nome: 'EB Instalações Elétricas', responsavel: '', registro: '', telefone: '' }} />}
+        : <ListaClientes lista={lista} resumo={resumo} empresa={emp ?? { nome: 'EB Energia', responsavel: '', registro: '', telefone: '' }} />}
     </>
   );
 }

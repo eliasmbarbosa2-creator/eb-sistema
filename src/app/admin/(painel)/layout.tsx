@@ -36,7 +36,7 @@ export default async function LayoutAdmin({ children }: { children: React.ReactN
           <Link className="brand" href="/admin">
             <img className="lg-d" src="/marca/marca.png" alt="" />
             <img className="lg-l" src="/marca/marca-claro.png" alt="" />
-            <span>{empresa?.nome ?? 'EB Instalações Elétricas'}</span>
+            <span>{empresa?.nome ?? 'EB Energia'}</span>
           </Link>
           <nav className="mode" aria-label="Alternar área">
             <a href="/" target="_blank" rel="noopener">Ver site</a>
