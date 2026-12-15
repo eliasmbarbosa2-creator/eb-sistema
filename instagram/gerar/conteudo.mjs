@@ -7,7 +7,7 @@ export const POSTS = [
         sub: 'Projetos e instalações elétricas para casas, comércios e indústrias em **BH e região**.' },
       // Foto do Elias: coloque em instagram/fotos/elias.jpg (rosto bem iluminado, de uniforme ou no trabalho).
       { tipo: 'pessoa', foto: 'elias.jpg', kicker: 'Quem está por trás', titulo: 'Elias\n**Barbosa**',
-        paras: ['Técnico em Eletrotécnica', 'Experiência **técnica e prática** na área elétrica: conhecimento da norma aplicado em **cada\u00a0serviço**.'] },
+        paras: ['Técnico em Eletrotécnica', 'Experiência **técnica e prática**: conhecimento da norma aplicado em **cada\u00a0serviço**.'] },
       { tipo: 'cards', kicker: 'O que fazemos', titulo: 'Do projeto à\n**execução**', tam: 100, cards: [
         { icone: 'prj', titulo: 'Projetos elétricos', texto: 'Quadro de cargas, divisão de circuitos e dimensionamento de cabos e disjuntores.' },
         { icone: 'qdc', titulo: 'Quadros de comando', texto: 'Montagem de painéis e partida de motores para comércio e indústria.' },
