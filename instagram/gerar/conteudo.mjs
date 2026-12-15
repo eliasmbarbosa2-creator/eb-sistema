@@ -3,11 +3,11 @@ export const POSTS = [
   {
     pasta: '01-apresentacao',
     slides: [
-      { tipo: 'marca', kicker: 'Prazer!', titulo: 'Chegou a\n**EB Energia**',
-        sub: 'Projetos e instalações elétricas para casas, comércios e indústrias em **BH e região**.' },
+      { tipo: 'marca',
+        sub: 'Projetos e instalações elétricas para casas, comércios e indústrias em **BH e região**.' },
       // Foto do Elias: coloque em instagram/fotos/elias.jpg (rosto bem iluminado, de uniforme ou no trabalho).
       { tipo: 'pessoa', foto: 'elias.jpg', kicker: 'Quem está por trás', titulo: 'Elias\n**Barbosa**',
-        paras: ['Técnico em Eletrotécnica e fundador da EB Energia.', 'O **"EB"** vem do meu nome: quem responde pelo seu serviço **sou eu**.'] },
+        paras: ['**Técnico em Eletrotécnica.**', 'Acompanho cada serviço de perto, **do orçamento à entrega**, com atenção à segurança e à norma.'] },
       { tipo: 'cards', kicker: 'O que fazemos', titulo: 'Do projeto à\n**execução**', tam: 100, cards: [
         { icone: 'prj', titulo: 'Projetos elétricos', texto: 'Quadro de cargas, divisão de circuitos e dimensionamento de cabos e disjuntores.' },
         { icone: 'qdc', titulo: 'Quadros de comando', texto: 'Montagem de painéis e partida de motores para comércio e indústria.' },
@@ -22,10 +22,10 @@ export const POSTS = [
         { icone: 'shield', titulo: 'NBR 5410', texto: 'Cabos, disjuntores, DR e DPS dimensionados para a carga real.' },
         { icone: 'list', titulo: 'Quadro identificado', texto: 'Você sabe o que cada disjuntor desliga.' },
         { icone: 'doc', titulo: 'Orçamento detalhado', texto: 'Materiais, mão de obra, prazo e pagamento, tudo em PDF.' },
-        { icone: 'clock', titulo: 'Garantia', texto: '90 dias na mão de obra.' },
+        { icone: 'check', titulo: 'Teste final', texto: 'Todos os circuitos testados antes da entrega.' },
       ] },
       { tipo: 'contato', kicker: 'Vamos conversar?', titulo: 'Peça o seu\n**orçamento**',
-        paras: ['Retorno em até **1 dia útil**.'], itens: [
+        itens: [
         { icone: 'wa', rotulo: 'WhatsApp', valor: '(31) 98244-7810' },
         { icone: 'ig', rotulo: 'Instagram', valor: '@ebenergia' },
         { icone: 'prj', rotulo: 'Site e formulário', valor: 'ebenergia.vercel.app' },
@@ -40,7 +40,7 @@ export const POSTS = [
       { tipo: 'etapa', n: 2, total: 4, icone: 'casa', titulo: 'Visita técnica', paras: ['No dia combinado, avalio a instalação, as cargas e o local.', 'Em serviços simples, dá para orçar **só pelas fotos**.'] },
       { tipo: 'etapa', n: 3, total: 4, icone: 'doc', titulo: 'Orçamento', paras: ['Você recebe a proposta em **PDF**, com materiais, mão de obra, prazo e forma de pagamento.', 'Pode aprovar **online**, pelo link da proposta.'] },
       { tipo: 'etapa', n: 4, total: 4, icone: 'ferramenta', titulo: 'Execução', paras: ['Serviço feito conforme a **NBR 5410**, com quadro identificado, teste final e local limpo.', 'Com **garantia** do serviço.'] },
-      { tipo: 'cta', kicker: 'Vamos começar?', titulo: 'Peça o seu\n**orçamento**', paras: ['Retorno em até **1 dia útil** para combinar a visita.'] },
+      { tipo: 'cta', kicker: 'Vamos começar?', titulo: 'Peça o seu\n**orçamento**' },
     ],
   },
   {

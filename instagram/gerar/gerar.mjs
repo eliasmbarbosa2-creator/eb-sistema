@@ -177,7 +177,7 @@ function slide(sl, i, n) {
     case 'sinais':
       return base(`${k}<div class="cards" style="gap:34px">${sl.itens.map((c) => `<div class="card alerta" style="padding:40px"><div><div class="num" style="font-size:120px;color:var(--alerta);margin-bottom:18px">${c.n}</div><h3 style="font-size:58px">${rico(c.titulo)}</h3><p style="font-size:34px">${rico(c.texto)}</p></div></div>`).join('')}</div>`);
     case 'marca':
-      return base(`<div class="marca-c"><img src="${LOGO}">${k}<h1>${rico(sl.titulo)}</h1>${sl.sub ? `<p class="sub">${rico(sl.sub)}</p>` : ''}</div>`, RAIO('raio-bg'));
+      return base(`<div class="marca-c"><img src="${LOGO}">${k}${sl.titulo ? `<h1>${rico(sl.titulo)}</h1>` : ''}${sl.sub ? `<p class="sub" style="${sl.titulo ? '' : 'font-size:46px;color:var(--ink);margin-top:0'}">${rico(sl.sub)}</p>` : ''}</div>`, RAIO('raio-bg'));
     case 'pessoa': {
       const f = FOTO(sl.foto);
       return base(`<div class="pessoa"><div class="ft" style="${f ? `background-image:url('${f}')` : ''}">${f ? '' : `<img src="${MARCA}">`}</div>${k}<h2>${rico(sl.titulo)}</h2>${sl.paras.map((p) => `<p class="txt">${rico(p)}</p>`).join('')}</div>`, RAIO('raio-bg'));

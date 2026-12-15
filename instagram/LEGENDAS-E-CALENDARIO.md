@@ -37,9 +37,9 @@ Hashtags locais usadas nas legendas: #EletricistaBH #BeloHorizonte #BHeRegiao. E
 ## Post 1 · Apresentação (carrossel, 3 artes) — `posts/01-apresentacao`
 
 ```
-Prazer, eu sou o Elias Barbosa, técnico em eletrotécnica e fundador da EB Energia! ⚡
+EB Energia: projetos e instalações elétricas em BH e região ⚡
 
-O "EB" vem do meu nome: quem responde pelo seu serviço sou eu.
+Sou o Elias Barbosa, técnico em eletrotécnica, e acompanho cada serviço de perto, do orçamento à entrega.
 
 Trabalho com:
 🔹 Projetos elétricos: quadro de cargas e divisão de circuitos
@@ -65,7 +65,7 @@ Como funciona o atendimento da EB? Simples, em 4 etapas 👇
 3️⃣ Orçamento: você recebe a proposta em PDF com materiais, mão de obra, prazo e pagamento, e pode aprovar online.
 4️⃣ Execução: serviço conforme a NBR 5410, quadro identificado, teste final e local limpo. Com garantia do serviço.
 
-Retorno em até 1 dia útil. Link na bio 📲
+Peça o seu orçamento pelo link na bio 📲
 
 #EletricistaBH #BeloHorizonte #BHeRegiao #OrcamentoEletrico #Eletricista #InstalacaoEletrica #ReformaEletrica
 ```
