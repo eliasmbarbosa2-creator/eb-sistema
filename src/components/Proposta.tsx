@@ -33,8 +33,8 @@ export default function Proposta({ d }: { d: DadosProposta }) {
     <div className="doc">
       <div className="doc-h">
         <div className="doc-id">
-          <img className="doc-logo lg-d" src="/marca/logo.png" alt="" />
-          <img className="doc-logo lg-l" src="/marca/logo-claro.png" alt="" />
+          <img className="doc-logo lg-d" src="/marca/eb-energia.png" alt="" />
+          <img className="doc-logo lg-l" src="/marca/eb-energia-claro.png" alt="" />
           <div><div className="doc-brand">{E.nome}</div><div className="sub">{[E.responsavel, E.registro].filter(Boolean).join(' · ')}</div><div className="sub">{[E.telefone, E.email].filter(Boolean).join(' · ')}</div></div>
         </div>
         <div className="r"><div className="eyebrow">Proposta comercial</div><div className="mono big">{numeroComRevisao(orc)}</div><div className="sub">Emissão: {dataBR(orc.data)}</div><div className="sub">Válida até: {dataBR(validoAte(orc))}</div></div>
@@ -51,7 +51,7 @@ export default function Proposta({ d }: { d: DadosProposta }) {
         <tr className="gt"><td>Total</td><td>{brl(t.total)}</td></tr>
       </tbody></table></div>
       {sec('Condições')}
-      {kv([['Forma de pagamento', condicaoTxt(orc, t.total)], ['Prazo de execução', prazoTxt(orc)], ['Validade da proposta', `${diasTxt(orc.validade_dias)} (até ${dataBR(validoAte(orc))})`], ['Garantia', '90 dias sobre a mão de obra'], ['Normas técnicas', 'ABNT NBR 5410, com TRT emitida no CFT']])}
+      {kv([['Forma de pagamento', condicaoTxt(orc, t.total)], ['Prazo de execução', prazoTxt(orc)], ['Validade da proposta', `${diasTxt(orc.validade_dias)} (até ${dataBR(validoAte(orc))})`], ['Garantia', '90 dias sobre a mão de obra'], ['Normas técnicas', 'ABNT NBR 5410']])}
       {orc.observacoes && <>{sec('Observações')}<p style={{ fontSize: '.92rem', whiteSpace: 'pre-wrap' }}>{orc.observacoes}</p></>}
       <div className="sign"><div>{E.responsavel || E.nome}<br /><span className="sub">Responsável técnico</span></div><div>{c.nome}<br /><span className="sub">De acordo</span></div></div>
     </div>

@@ -52,8 +52,8 @@ export const CONTEUDO_PADRAO: ConteudoSite =
       "texto": "Instalações conforme a NBR 5410"
     },
     {
-      "icone": "doc",
-      "texto": "Orçamento detalhado por escrito"
+      "icone": "list",
+      "texto": "Quadro organizado e identificado"
     },
     {
       "icone": "clock",

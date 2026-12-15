@@ -1,4 +1,4 @@
-// Gera a logo "EB Energia" (versões clara e escura), as fotos de perfil e atualiza public/marca/logo*.png.
+// Gera a logo "EB Energia" (versões clara e escura), as fotos de perfil e atualiza public/marca/eb-energia*.png.
 // Uso: node instagram/gerar/logo.mjs
 import { createRequire } from 'node:module';
 import { writeFileSync, mkdirSync, mkdtempSync } from 'node:fs';
@@ -50,7 +50,7 @@ for (const v of ['escura', 'clara']) {
   await foto(pagina(`<div class="perfil">${logo(v)}</div>`, COR[v].fundo), join(SAIDA, `perfil-fundo-${v === 'clara' ? 'escuro' : 'claro'}.png`), {});
 }
 // Logos do site, das propostas e do PDF: com subtítulo, 2x para ficar nítido
-await foto(pagina(logo('escura', true), 'transparent'), join(RAIZ, 'public/marca/logo.png'), { recorte: true, escala: 2 });
-await foto(pagina(logo('clara', true), 'transparent'), join(RAIZ, 'public/marca/logo-claro.png'), { recorte: true, escala: 2 });
+await foto(pagina(logo('escura', true), 'transparent'), join(RAIZ, 'public/marca/eb-energia.png'), { recorte: true, escala: 2 });
+await foto(pagina(logo('clara', true), 'transparent'), join(RAIZ, 'public/marca/eb-energia-claro.png'), { recorte: true, escala: 2 });
 await browser.close();
 console.log('ok logos');

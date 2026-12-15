@@ -57,7 +57,7 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
                 </div>
               )}
             </div>
-            <img className="hero-logo" src="/marca/logo-claro.png" alt={`Logo ${E.nome}`} />
+            <img className="hero-logo" src="/marca/eb-energia-claro.png" alt={`Logo ${E.nome}`} />
           </div>
         </section>
 

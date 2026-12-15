@@ -8,10 +8,13 @@ const P = (s: unknown) => String(s ?? '').replace(/[−–—]/g, '-').replace(/
 
 async function logo(): Promise<{ data: string; r: number } | null> {
   try {
-    const b = await (await fetch('/marca/logo.png')).blob();
-    const data = await new Promise<string>((ok, er) => { const f = new FileReader(); f.onload = () => ok(String(f.result)); f.onerror = er; f.readAsDataURL(b); });
-    const r = await new Promise<number>((ok) => { const i = new Image(); i.onload = () => ok(i.naturalWidth / i.naturalHeight); i.onerror = () => ok(1); i.src = data; });
-    return { data, r };
+    // Reduz a logo e converte para JPEG (fundo branco): o PDF fica leve para mandar no WhatsApp.
+    const img = await new Promise<HTMLImageElement>((ok, er) => { const i = new Image(); i.onload = () => ok(i); i.onerror = er; i.src = '/marca/eb-energia.png'; });
+    const w = 600, h = Math.round(w * img.naturalHeight / img.naturalWidth);
+    const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+    const ctx = cv.getContext('2d'); if (!ctx) return null;
+    ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 0, w, h); ctx.drawImage(img, 0, 0, w, h);
+    return { data: cv.toDataURL('image/jpeg', 0.92), r: w / h };
   } catch { return null; }
 }
 
@@ -24,7 +27,7 @@ export async function gerarPDF(d: DadosProposta): Promise<Blob> {
   let y = 20, n = 1, X = MG;
   const fim = () => { y = (doc as unknown as { lastAutoTable: { finalY: number } }).lastAutoTable.finalY; };
 
-  if (LG) { const h = 24, w = h * LG.r; doc.addImage(LG.data, 'PNG', MG, y - 10, w, h); X = MG + w + 5; }
+  if (LG) { const h = 24, w = h * LG.r; doc.addImage(LG.data, 'JPEG', MG, y - 10, w, h); X = MG + w + 5; }
   doc.setTextColor(...INK); doc.setFont('helvetica', 'bold'); doc.setFontSize(17); doc.text(P(E.nome), X, y);
   doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor(...MU);
   doc.text(P([E.responsavel, E.registro].filter(Boolean).join(' · ')), X, y + 5.5);
@@ -64,7 +67,7 @@ export async function gerarPDF(d: DadosProposta): Promise<Blob> {
     didParseCell: (h) => { if (h.row.index === res.length - 1) { h.cell.styles.fontStyle = 'bold'; h.cell.styles.fontSize = 12.5; h.cell.styles.textColor = CU; } } }); fim();
   sec('Condições');
   autoTable(doc, { startY: y, margin: { left: MG, right: MG }, theme: 'plain',
-    body: [['Forma de pagamento', condicaoTxt(orc, t.total)], ['Prazo de execução', prazoTxt(orc)], ['Validade da proposta', `${diasTxt(orc.validade_dias)} (até ${dataBR(validoAte(orc))})`], ['Garantia', '90 dias sobre a mão de obra'], ['Normas técnicas', 'ABNT NBR 5410, com TRT emitida no CFT']].map((r) => r.map(P)),
+    body: [['Forma de pagamento', condicaoTxt(orc, t.total)], ['Prazo de execução', prazoTxt(orc)], ['Validade da proposta', `${diasTxt(orc.validade_dias)} (até ${dataBR(validoAte(orc))})`], ['Garantia', '90 dias sobre a mão de obra'], ['Normas técnicas', 'ABNT NBR 5410']].map((r) => r.map(P)),
     styles: { fontSize: 9, textColor: INK, cellPadding: { top: 1.6, bottom: 1.6, left: 0, right: 3 } }, columnStyles: { 0: { cellWidth: 40, textColor: MU, fontSize: 8 } } }); fim();
   if (orc.observacoes) {
     sec('Observações'); doc.setFont('helvetica', 'normal'); doc.setFontSize(9); doc.setTextColor(...INK);

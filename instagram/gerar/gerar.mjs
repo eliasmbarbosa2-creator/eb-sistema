@@ -14,7 +14,7 @@ const RAIZ = join(AQUI, '..', '..');
 const SAIDA = join(RAIZ, 'instagram');
 const url = (p) => pathToFileURL(p).href;
 const MARCA = url(join(RAIZ, 'public/marca/marca-claro.png'));
-const LOGO = url(join(RAIZ, 'public/marca/logo-claro.png'));
+const LOGO = url(join(RAIZ, 'public/marca/eb-energia-claro.png'));
 const FOTO = (n) => { const p = join(SAIDA, 'fotos', n); return existsSync(p) ? url(p) : null; };
 
 // Mesmos ícones de traço do site (src/lib/icones.tsx) + alguns extras para as artes.
