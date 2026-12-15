@@ -3,16 +3,33 @@ export const POSTS = [
   {
     pasta: '01-apresentacao',
     slides: [
-      { tipo: 'capa', logo: true, kicker: 'Prazer!', titulo: 'Eu sou o\n**Elias Barbosa**', tam: 118,
-        sub: 'Técnico em Eletrotécnica e fundador da EB Energia. O "EB" vem do meu nome: quem responde pelo seu serviço sou eu.',
-        tags: ['Residencial', 'Comercial', 'Industrial'] },
+      { tipo: 'marca', kicker: 'Prazer!', titulo: 'Chegou a\n**EB Energia**',
+        sub: 'Projetos e instalações elétricas para casas, comércios e indústrias em **BH e região**.' },
+      // Foto do Elias: coloque em instagram/fotos/elias.jpg (rosto bem iluminado, de uniforme ou no trabalho).
+      { tipo: 'pessoa', foto: 'elias.jpg', kicker: 'Quem está por trás', titulo: 'Elias\n**Barbosa**',
+        paras: ['Técnico em Eletrotécnica e fundador da EB Energia.', 'O **"EB"** vem do meu nome: quem responde pelo seu serviço **sou eu**.'] },
       { tipo: 'cards', kicker: 'O que fazemos', titulo: 'Do projeto à\n**execução**', tam: 100, cards: [
         { icone: 'prj', titulo: 'Projetos elétricos', texto: 'Quadro de cargas, divisão de circuitos e dimensionamento de cabos e disjuntores.' },
         { icone: 'qdc', titulo: 'Quadros de comando', texto: 'Montagem de painéis e partida de motores para comércio e indústria.' },
         { icone: 'ins', titulo: 'Instalações e reformas', texto: 'Troca de quadro, tomadas, chuveiros, iluminação e circuitos novos.' },
       ] },
-      { tipo: 'cta', kicker: 'Por que a EB', titulo: 'Segurança\nem **primeiro lugar**',
-        paras: ['Técnico em Eletrotécnica, serviço conforme a **NBR 5410**, quadro organizado e identificado e orçamento **por escrito**, sem surpresas.'] },
+      { tipo: 'cards', kicker: 'Para quem', titulo: 'Da sua casa\nà **indústria**', tam: 100, cards: [
+        { icone: 'home', titulo: 'Residencial', texto: 'Casas e apartamentos: troca de quadro, chuveiros, tomadas, iluminação e reformas.' },
+        { icone: 'shop', titulo: 'Comercial', texto: 'Lojas, clínicas e escritórios: aumento de carga, circuitos trifásicos e iluminação.' },
+        { icone: 'fab', titulo: 'Industrial', texto: 'Galpões e indústrias: partida de motores, painéis de comando e manutenção.' },
+      ] },
+      { tipo: 'grade', kicker: 'Nossos compromissos', titulo: 'Segurança em\n**primeiro lugar**', tam: 84, cards: [
+        { icone: 'shield', titulo: 'NBR 5410', texto: 'Cabos, disjuntores, DR e DPS dimensionados para a carga real.' },
+        { icone: 'list', titulo: 'Quadro identificado', texto: 'Você sabe o que cada disjuntor desliga.' },
+        { icone: 'doc', titulo: 'Orçamento detalhado', texto: 'Materiais, mão de obra, prazo e pagamento, tudo em PDF.' },
+        { icone: 'clock', titulo: 'Garantia', texto: '90 dias na mão de obra.' },
+      ] },
+      { tipo: 'contato', kicker: 'Vamos conversar?', titulo: 'Peça o seu\n**orçamento**',
+        paras: ['Retorno em até **1 dia útil**.'], itens: [
+        { icone: 'wa', rotulo: 'WhatsApp', valor: '(31) 98244-7810' },
+        { icone: 'ig', rotulo: 'Instagram', valor: '@ebenergia' },
+        { icone: 'prj', rotulo: 'Site e formulário', valor: 'ebenergia.vercel.app' },
+      ] },
     ],
   },
   {
@@ -32,7 +49,7 @@ export const POSTS = [
       { tipo: 'capa', kicker: 'Dica de segurança', titulo: 'O seu quadro\ntem **DR**?', sub: 'O dispositivo que protege as **pessoas** contra choque elétrico. Arraste e veja se a sua casa tem.' },
       { tipo: 'texto', icone: 'botao', kicker: 'O que é', titulo: 'Dispositivo\n**Diferencial Residual**', paras: ['O DR compara a corrente que **vai** com a que **volta** no circuito.', 'Se uma parte "escapa", por exemplo pelo corpo de alguém, ele **desliga em milésimos de segundo**.'] },
       { tipo: 'vs', kicker: 'Não confunda', titulo: 'Disjuntor **≠** DR', cards: [
-        { icone: 'disj', titulo: 'Disjuntor', texto: 'Protege os **fios** contra sobrecarga e curto-circuito.' },
+        { icone: 'disj', titulo: 'Disjuntor', texto: 'Protege os **cabos** contra sobrecarga e curto-circuito.' },
         { icone: 'pessoa', titulo: 'DR', texto: 'Protege as **pessoas** contra choque e fuga de corrente.' },
       ], rodape: 'Um **não substitui** o outro: a instalação segura tem os dois.' },
       { tipo: 'lista', kicker: 'NBR 5410', titulo: 'Onde o DR\né **obrigatório**', tam: 96, itens: [
@@ -41,8 +58,8 @@ export const POSTS = [
         'Tomadas em áreas externas',
         'Garagens e áreas molhadas ou que são lavadas',
       ], aviso: 'A norma pede DR de **alta sensibilidade (30 mA)** nesses circuitos.' },
-      { tipo: 'texto', icone: 'check', kicker: 'Faça você mesmo', titulo: 'Teste o DR\n**todo mês**', paras: ['Aperte o botão **"T"** (teste) do DR com a casa funcionando.', 'Ele tem que **desarmar na hora**. Depois é só religar.'], aviso: 'Não desarmou? O DR pode estar com defeito. Chame um eletricista.' },
-      { tipo: 'texto', icone: 'alerta', kicker: 'Atenção', titulo: 'O DR desarma\n**sozinho**?', paras: ['**Nunca retire o DR** para "resolver".', 'O desarme avisa que há fuga de corrente: aparelho com defeito, umidade ou fio com a isolação danificada. O certo é **achar a causa**.'] },
+      { tipo: 'texto', icone: 'check', kicker: 'Faça você mesmo', titulo: 'Teste o DR\n**todo mês**', paras: ['Aperte o botão **"T"** (teste) do DR com a casa funcionando.', 'Ele tem que **desarmar na hora**. Depois é só religar.'], aviso: 'Não desarmou? O DR pode estar com defeito. **Chame a EB Energia.**' },
+      { tipo: 'texto', icone: 'alerta', kicker: 'Atenção', titulo: 'O DR desarma\n**sozinho**?', paras: ['**Nunca retire o DR** para "resolver".', 'O desarme avisa que há fuga de corrente: aparelho com defeito, umidade ou cabo com a isolação danificada. O certo é **achar a causa**.'] },
       { tipo: 'cta', kicker: 'Seu quadro não tem DR?', titulo: 'Avaliamos e\n**instalamos**', paras: ['Verificação do quadro, instalação do DR e identificação dos circuitos.'] },
     ],
   },
@@ -59,12 +76,12 @@ export const POSTS = [
         { n: '04', titulo: 'Luz que pisca ou enfraquece', texto: 'As lâmpadas oscilam quando um aparelho potente é ligado.' },
       ] },
       { tipo: 'sinais', kicker: 'Sinais 5 e 6', itens: [
-        { n: '05', titulo: 'Benjamim e extensão fixos', texto: 'Vários aparelhos na mesma tomada, todos os dias.' },
-        { n: '06', titulo: 'Fios quentes ou ressecados', texto: 'Cabos aquecidos, com a capa endurecida ou cheios de emendas.' },
+        { n: '05', titulo: 'Benjamim (adaptador de tomadas)', texto: 'Vários aparelhos no mesmo adaptador ou extensão, todos os dias.' },
+        { n: '06', titulo: 'Cabos quentes ou ressecados', texto: 'Cabos aquecidos, com a capa endurecida ou cheios de emendas.' },
       ] },
       { tipo: 'lista', x: true, kicker: 'O que NÃO fazer', titulo: 'Erros que\n**pioram** o problema', tam: 96, itens: [
-        'Trocar o disjuntor por um **maior**: o disjuntor protege o fio, e o fio continua o mesmo',
-        'Ligar mais aparelhos em **benjamins** e extensões',
+        'Trocar o disjuntor por um **maior**: o disjuntor protege o cabo, e o cabo continua o mesmo',
+        'Ligar mais aparelhos em **benjamins (adaptadores de tomadas)** e extensões',
         'Ignorar o cheiro de queimado ou a tomada quente',
       ], aviso: 'Sobrecarga é uma das principais causas de **incêndio** de origem elétrica.' },
       { tipo: 'cta', kicker: 'Reconheceu algum sinal?', titulo: 'Faça uma\n**avaliação**', paras: ['Verificamos circuitos, cabos e disjuntores e indicamos a solução certa: divisão de circuitos, troca de cabos ou aumento de carga.'] },
@@ -74,7 +91,7 @@ export const POSTS = [
     pasta: '06-modelo-antes-e-depois',
     slides: [
       { tipo: 'lado', titulo: 'Troca de **quadro**', texto: 'Residência · circuitos separados, DR e identificação', local: 'BH e região' },
-      { tipo: 'foto', arquivo: 'antes.jpg', selo: 'antes', titulo: 'Como estava', texto: 'Fios soltos, sem DR e sem identificação dos circuitos.' },
+      { tipo: 'foto', arquivo: 'antes.jpg', selo: 'antes', titulo: 'Como estava', texto: 'Cabos soltos, sem DR e sem identificação dos circuitos.' },
       { tipo: 'foto', arquivo: 'depois.jpg', selo: 'depois', titulo: 'Como ficou', texto: 'Quadro novo, organizado, com DR, DPS e circuitos etiquetados.' },
       { tipo: 'lista', kicker: 'O que foi feito', titulo: 'Serviço\n**executado**', tam: 96, itens: [
         'Substituição do quadro de distribuição',

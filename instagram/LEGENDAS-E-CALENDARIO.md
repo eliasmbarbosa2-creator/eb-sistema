@@ -77,7 +77,7 @@ O seu quadro tem DR? 🤔
 
 O DR (Dispositivo Diferencial Residual) é o equipamento que protege as PESSOAS contra choque elétrico. Ele percebe quando uma parte da corrente "escapa" e desliga o circuito em milésimos de segundo.
 
-⚠️ Disjuntor e DR são coisas diferentes: o disjuntor protege os fios, o DR protege você.
+⚠️ Disjuntor e DR são coisas diferentes: o disjuntor protege os cabos, o DR protege você.
 
 ✅ A NBR 5410 exige DR de 30 mA nos circuitos de banheiros, cozinhas, lavanderias, áreas externas e áreas molhadas.
 ✅ Teste todo mês: aperte o botão "T". Ele tem que desarmar na hora.
@@ -98,10 +98,10 @@ Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 02. Tomada, plugue ou espelho quente ou escurecido
 03. Cheiro de queimado ou de plástico derretido
 04. Luz que pisca ou enfraquece ao ligar um aparelho
-05. Benjamim e extensão como solução fixa
-06. Fios quentes, ressecados ou cheios de emendas
+05. Benjamim (adaptador de tomadas) e extensão como solução fixa
+06. Cabos quentes, ressecados ou cheios de emendas
 
-🚫 E o erro mais comum: trocar o disjuntor por um maior. O disjuntor protege o fio. Se o fio continua o mesmo, ele vai esquentar e o disjuntor não desarma mais.
+🚫 E o erro mais comum: trocar o disjuntor por um maior. O disjuntor protege o cabo. Se o cabo continua o mesmo, ele vai esquentar e o disjuntor não desarma mais.
 
 Reconheceu algum sinal? Faça uma avaliação antes que vire problema. Link na bio 📲
 
@@ -141,7 +141,7 @@ Dica de foto: mesmo ângulo e mesma distância no antes e no depois, celular em 
 ```
 Antes e depois ⚡ Troca de quadro em [bairro], [cidade].
 
-Como estava: [fios soltos, sem DR, sem identificação…]
+Como estava: [cabos soltos, sem DR, sem identificação…]
 Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
 
 ✅ Substituição do quadro de distribuição
@@ -168,7 +168,7 @@ Ritmo: **2 posts por semana (terça e quinta, por volta das 19h)** + stories 3 v
 | até 16/12 | Arrumar o perfil (nome, @, foto, bio, link, destaques) | Ver "Arrumar o perfil" |
 | **Qui 17/12** | **Post 1 Apresentação** + **Post 2 Como funciona** | Os dois no mesmo dia: quem entrar no perfil já entende o que você faz. Story: "Chegamos no Instagram!" |
 | Sex 18/12 | Story | Divulgue o @ no status do WhatsApp e nos grupos do bairro |
-| **Ter 22/12** | **Dica de Natal: pisca-pisca e extensões** | Foto de um benjamim cheio ou reels. Legenda abaixo |
+| **Ter 22/12** | **Dica de Natal: pisca-pisca e extensões** | Foto de um benjamim (adaptador de tomadas) cheio ou reels. Legenda abaixo |
 | Qui 24/12 | Story de boas festas | Sem post no feed |
 | **Ter 29/12** | **Post 3 DR no quadro** | Story com enquete: "Seu quadro tem DR? Sim / Não sei" |
 | Qui 31/12 | Story de feliz ano novo + "agenda de janeiro aberta" | Link para o orçamento |
@@ -182,8 +182,8 @@ Legenda da dica de Natal (22/12):
 ```
 Pisca-pisca, árvore e luzes na varanda? 🎄 Cuidado com a sobrecarga!
 
-🔹 Não ligue vários enfeites no mesmo benjamim
-🔹 Use extensão com fio grosso e sem emendas, e desenrole toda
+🔹 Não ligue vários enfeites no mesmo benjamim (adaptador de tomadas)
+🔹 Use extensão com cabo de bitola adequada, sem emendas, e desenrole toda
 🔹 Na área externa, só produto próprio para uso externo, em tomada protegida por DR
 🔹 Desligue os enfeites ao sair de casa e na hora de dormir
 🔹 Tomada ou plugue esquentando? Desligue na hora

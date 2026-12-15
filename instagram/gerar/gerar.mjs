@@ -108,6 +108,20 @@ h1 em,h2 em,p em,li em,.aviso em,.cta-box em{font-style:normal;color:var(--ac2)}
 .aviso svg{flex:none;color:var(--alerta)}
 .claro .aviso{background:#FFF4E2;border-color:#F2C77E;color:#6B4A12}
 .logo-capa{position:absolute;right:88px;top:200px;width:300px;opacity:.95}
+.marca-c{display:flex;flex-direction:column;align-items:center;text-align:center}
+.marca-c img{width:560px;margin-bottom:64px}
+.marca-c h1{font-size:110px}
+.marca-c .sub{margin-left:auto;margin-right:auto}
+.pessoa{display:flex;flex-direction:column;align-items:flex-start}
+.pessoa .ft{width:300px;height:300px;border-radius:50%;border:6px solid var(--ac2);background:#0C1315 center/cover no-repeat;display:grid;place-items:center;margin-bottom:46px;overflow:hidden}
+.pessoa .ft img{width:62%}
+.grade4{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grade4 .card{flex-direction:column;gap:14px;padding:28px}
+.grade4 .card h3{font-size:42px}
+.contatos{display:flex;flex-direction:column;gap:20px;margin-top:40px}
+.contatos div{display:flex;align-items:center;gap:22px;font-size:40px;font-weight:500}
+.contatos .ico{flex:none;width:76px;height:76px;border-radius:18px;background:rgba(3,128,172,.18);color:var(--ac2);display:grid;place-items:center}
+.contatos small{display:block;font-size:24px;color:var(--mute);font-weight:400;letter-spacing:.04em}
 .cta-box{background:var(--ac);color:#fff;border-radius:26px;padding:46px 50px;margin-top:48px}
 .cta-box .t{font-family:'Barlow Condensed';font-weight:800;font-size:66px;text-transform:uppercase;line-height:1}
 .cta-box .d{font-size:32px;margin-top:14px;opacity:.95}
@@ -162,6 +176,16 @@ function slide(sl, i, n) {
       return base(`<div class="trilha">${Array.from({ length: sl.total }, (_, j) => `<i class="${j < sl.n ? 'on' : ''}"></i>`).join('')}</div><div style="display:flex;align-items:flex-end;gap:36px;margin-bottom:26px"><div class="num">${sl.n}</div><div style="color:var(--ac2);padding-bottom:18px">${svg(sl.icone, 120, 1.4)}</div></div><div class="etapa-n">Etapa ${sl.n} de ${sl.total}</div><h2>${rico(sl.titulo)}</h2>${sl.paras.map((p) => `<p class="txt">${rico(p)}</p>`).join('')}`, RAIO('raio-bg'));
     case 'sinais':
       return base(`${k}<div class="cards" style="gap:34px">${sl.itens.map((c) => `<div class="card alerta" style="padding:40px"><div><div class="num" style="font-size:120px;color:var(--alerta);margin-bottom:18px">${c.n}</div><h3 style="font-size:58px">${rico(c.titulo)}</h3><p style="font-size:34px">${rico(c.texto)}</p></div></div>`).join('')}</div>`);
+    case 'marca':
+      return base(`<div class="marca-c"><img src="${LOGO}">${k}<h1>${rico(sl.titulo)}</h1>${sl.sub ? `<p class="sub">${rico(sl.sub)}</p>` : ''}</div>`, RAIO('raio-bg'));
+    case 'pessoa': {
+      const f = FOTO(sl.foto);
+      return base(`<div class="pessoa"><div class="ft" style="${f ? `background-image:url('${f}')` : ''}">${f ? '' : `<img src="${MARCA}">`}</div>${k}<h2>${rico(sl.titulo)}</h2>${sl.paras.map((p) => `<p class="txt">${rico(p)}</p>`).join('')}</div>`, RAIO('raio-bg'));
+    }
+    case 'grade':
+      return base(`${k}<h2 style="font-size:${sl.tam ?? 96}px">${rico(sl.titulo)}</h2><div class="grade4">${sl.cards.map((c) => `<div class="card"><div class="ico">${svg(c.icone, 54)}</div><h3>${rico(c.titulo)}</h3><p>${rico(c.texto)}</p></div>`).join('')}</div>`);
+    case 'contato':
+      return base(`${k}<h2>${rico(sl.titulo)}</h2>${sl.paras ? sl.paras.map((p) => `<p class="txt">${rico(p)}</p>`).join('') : ''}<div class="contatos">${sl.itens.map((c) => `<div><span class="ico">${svg(c.icone, 44)}</span><span><small>${esc(c.rotulo)}</small>${esc(c.valor)}</span></div>`).join('')}</div>`, RAIO('raio-bg'));
     case 'cta':
       return base(`${k}<h2>${rico(sl.titulo)}</h2>${sl.paras ? sl.paras.map((p) => `<p class="txt">${rico(p)}</p>`).join('') : ''}<div class="cta-box"><div class="t">${rico(sl.botao ?? 'Peça seu orçamento')}</div><div class="d">${rico(sl.detalhe ?? 'Pelo WhatsApp ou pelo formulário do site · link na bio')}</div></div>`, RAIO('raio-bg'));
     case 'foto': {
