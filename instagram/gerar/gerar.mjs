@@ -66,7 +66,7 @@ body{font-family:'IBM Plex Sans';color:var(--ink);-webkit-font-smoothing:antiali
 .claro .grade{opacity:.5;background-image:linear-gradient(#DCE5E8 1px,transparent 1px),linear-gradient(90deg,#DCE5E8 1px,transparent 1px)}
 .raio-bg{position:absolute;right:-90px;bottom:120px;width:560px;fill:var(--ac);opacity:.09}
 .topo{position:relative;display:flex;align-items:center;justify-content:space-between;font-family:'Barlow Condensed';font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:26px;color:var(--mute)}
-.topo .m{display:flex;align-items:center;gap:16px}.topo img{height:46px}
+.topo .m{display:flex;align-items:center;gap:16px}.topo .m span{display:flex;flex-direction:column;line-height:1.05;color:var(--ink)}.topo .subt{font-style:normal;font-size:19px;letter-spacing:.16em;color:var(--mute);margin-top:3px}.claro .topo .m span{color:var(--bg)}.topo img{height:46px}
 .claro .topo{color:#5B6D72}
 .pag{font-family:'IBM Plex Sans';font-weight:500;letter-spacing:.06em;font-size:24px}
 .corpo{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;padding-bottom:40px}
@@ -138,7 +138,7 @@ h1 em,h2 em,p em,li em,.aviso em,.cta-box em{font-style:normal;color:var(--ac2)}
 .perfil img{width:600px}
 `;
 
-const topo = (i, n) => `<div class="topo"><div class="m"><img src="${MARCA}">EB Energia</div>${n > 1 ? `<div class="pag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>` : ''}</div>`;
+const topo = (i, n) => `<div class="topo"><div class="m"><img src="${MARCA}"><span>EB Energia<i class="subt">Projetos e Instalações Elétricas</i></span></div>${n > 1 ? `<div class="pag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>` : ''}</div>`;
 const rodape = (ultimo) => `<div class="rodape"><span><b>Elias Barbosa</b> · Técnico em Eletrotécnica</span>${ultimo ? '<span class="seta">Link na bio ↗</span>' : `<span class="seta">Arraste ${svg('setas', 34, 2.2).replace('M4 9h13l-3-3M20 15H7l3 3', 'M4 12h15M14 6l6 6-6 6')}</span>`}</div>`;
 
 function slide(sl, i, n) {

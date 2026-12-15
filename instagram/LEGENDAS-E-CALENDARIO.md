@@ -6,19 +6,21 @@ Nada aqui menciona CFT ou TRT: isso só entra depois do registro no CRT-MG.
 - Capas dos destaques (1080×1920): `instagram/destaques/`
 - Logo e fotos de perfil: `instagram/marca/`
   - `perfil-fundo-escuro.png` e `perfil-fundo-claro.png`: foto de perfil (a logo cabe inteira no círculo)
-  - `logo-eb-energia-clara.png` (para fundo escuro) e `logo-eb-energia-escura.png` (para fundo claro): sem fundo, para cartão, uniforme, adesivo etc.
+  - `logo-eb-energia-clara.png` (para fundo escuro) e `logo-eb-energia-escura.png` (para fundo claro): sem fundo, para adesivo, ícone etc.
+  - `logo-eb-energia-clara-subtitulo.png` e `logo-eb-energia-escura-subtitulo.png`: com "Projetos e Instalações Elétricas", para cartão, uniforme, fachada e documentos
 
 Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node instagram/gerar/gerar.mjs` (a logo: `node instagram/gerar/logo.mjs`).
 
 ## Arrumar o perfil
 
 1. **Nome de usuário** (Editar perfil): tente `ebenergia`, `eb.energia`, `ebenergia.oficial` ou `ebenergia.mg`.
-2. **Nome:** `EB Energia | Elias Barbosa` (o campo nome também entra na busca).
+2. **Nome:** `EB Energia | Eletricista BH` (máx. 30 caracteres). O campo nome entra na busca, e "eletricista BH" é o que o cliente digita. O subtítulo vai na 1ª linha da bio.
 3. **Categoria:** *Eletricista* ou *Serviço de eletricidade*. Tire o "Perfil gerado por IA", se foi marcado.
 4. **Foto de perfil:** `marca/perfil-fundo-escuro.png` (combina com as artes) ou `marca/perfil-fundo-claro.png`.
 5. **Bio** (até 150 caracteres):
    ```
-   ⚡ Elias Barbosa · Técnico em Eletrotécnica
+   ⚡ Projetos e Instalações Elétricas
+   👷 Elias Barbosa · Técnico em Eletrotécnica
    🏠 Residencial · 🏪 Comercial · 🏭 Industrial
    📍 Belo Horizonte e região · Atendo todo MG
    👇 Peça seu orçamento
