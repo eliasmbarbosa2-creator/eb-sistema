@@ -12,7 +12,7 @@ export const POSTS = [
         { icone: 'ins', titulo: 'Instalações e reformas', texto: 'Troca de quadro, tomadas, chuveiros, iluminação e circuitos novos.' },
       ] },
       { tipo: 'cta', kicker: 'Por que a EB', titulo: 'Segurança\nem **primeiro lugar**',
-        paras: ['Técnico em Eletrotécnica registrado no CFT, com **TRT** dos serviços, quadro organizado e identificado e orçamento **por escrito**, sem surpresas.'] },
+        paras: ['Técnico em Eletrotécnica, serviço conforme a **NBR 5410**, quadro organizado e identificado e orçamento **por escrito**, sem surpresas.'] },
     ],
   },
   {
@@ -22,7 +22,7 @@ export const POSTS = [
       { tipo: 'etapa', n: 1, total: 4, icone: 'chat', titulo: 'Pedido', paras: ['Você conta o que precisa pelo **WhatsApp**, pelo **formulário do site** ou por mensagem aqui no Instagram.', 'Fotos do local e do quadro ajudam muito.'] },
       { tipo: 'etapa', n: 2, total: 4, icone: 'casa', titulo: 'Visita técnica', paras: ['No dia combinado, avalio a instalação, as cargas e o local.', 'Em serviços simples, dá para orçar **só pelas fotos**.'] },
       { tipo: 'etapa', n: 3, total: 4, icone: 'doc', titulo: 'Orçamento', paras: ['Você recebe a proposta em **PDF**, com materiais, mão de obra, prazo e forma de pagamento.', 'Pode aprovar **online**, pelo link da proposta.'] },
-      { tipo: 'etapa', n: 4, total: 4, icone: 'ferramenta', titulo: 'Execução', paras: ['Serviço feito conforme a **NBR 5410**, com quadro identificado, teste final e local limpo.', 'Com **TRT** e garantia.'] },
+      { tipo: 'etapa', n: 4, total: 4, icone: 'ferramenta', titulo: 'Execução', paras: ['Serviço feito conforme a **NBR 5410**, com quadro identificado, teste final e local limpo.', 'Com **garantia** do serviço.'] },
       { tipo: 'cta', kicker: 'Vamos começar?', titulo: 'Peça o seu\n**orçamento**', paras: ['Retorno em até **1 dia útil** para combinar a visita.'] },
     ],
   },
@@ -71,24 +71,6 @@ export const POSTS = [
     ],
   },
   {
-    pasta: '05-dicas-o-que-e-trt',
-    slides: [
-      { tipo: 'capa', kicker: 'Você sabia?', titulo: 'O que é\n**TRT**?', sub: 'E por que você deve pedir no seu serviço elétrico.' },
-      { tipo: 'texto', icone: 'doc', kicker: 'Significado', titulo: 'Termo de\nResponsabilidade\n**Técnica**', paras: ['É o documento em que o técnico **registrado no CFT** assume oficialmente a responsabilidade pelo projeto ou serviço.', 'Fica registrado **quem fez, o quê e onde**.'] },
-      { tipo: 'vs', kicker: 'É como a ART', titulo: 'TRT × **ART**', cards: [
-        { icone: 'badge', titulo: 'TRT', texto: 'Emitida pelo **técnico industrial**, no Sistema CFT/CRTs.' },
-        { icone: 'badge', titulo: 'ART', texto: 'Emitida pelo **engenheiro**, no Sistema Confea/Crea.' },
-      ], rodape: 'A finalidade é a mesma: **registrar o responsável técnico** pelo serviço.' },
-      { tipo: 'lista', kicker: 'Quando pedir', titulo: 'Quando a TRT\n**faz diferença**', tam: 96, itens: [
-        'Projetos elétricos e aumento de carga',
-        'Montagem de quadros e painéis de comando',
-        'Laudos, vistorias e manutenções',
-        'Quando a **concessionária, prefeitura, condomínio ou seguradora** pedem',
-      ] },
-      { tipo: 'cta', kicker: 'Na EB é assim', titulo: 'Serviço com\n**responsabilidade**', paras: ['Emitimos a **TRT** dos projetos e serviços executados. Você sabe exatamente quem responde pelo trabalho.'] },
-    ],
-  },
-  {
     pasta: '06-modelo-antes-e-depois',
     slides: [
       { tipo: 'lado', titulo: 'Troca de **quadro**', texto: 'Residência · circuitos separados, DR e identificação', local: 'Cidade – UF' },
@@ -98,7 +80,7 @@ export const POSTS = [
         'Substituição do quadro de distribuição',
         'Instalação de DR e DPS',
         'Divisão e identificação dos circuitos',
-        'Teste final e emissão da TRT',
+        'Teste final de todos os circuitos',
       ] },
       { tipo: 'cta', kicker: 'Quer o mesmo na sua casa?', titulo: 'Peça o seu\n**orçamento**' },
     ],
@@ -118,4 +100,26 @@ export const DESTAQUES = [
   { arquivo: 'destaque-quadros-de-comando', icone: 'qdc' },
   { arquivo: 'destaque-dicas', icone: 'lampada' },
   { arquivo: 'destaque-orcamento', icone: 'doc' },
+];
+
+// Publicar só depois do registro no CRT (o CTA diz que a EB emite TRT). Para gerar, mova de volta para POSTS.
+export const POSTS_DEPOIS_DO_REGISTRO = [
+  {
+    pasta: '05-dicas-o-que-e-trt',
+    slides: [
+      { tipo: 'capa', kicker: 'Você sabia?', titulo: 'O que é\n**TRT**?', sub: 'E por que você deve pedir no seu serviço elétrico.' },
+      { tipo: 'texto', icone: 'doc', kicker: 'Significado', titulo: 'Termo de\nResponsabilidade\n**Técnica**', paras: ['É o documento em que o técnico **registrado no CFT** assume oficialmente a responsabilidade pelo projeto ou serviço.', 'Fica registrado **quem fez, o quê e onde**.'] },
+      { tipo: 'vs', kicker: 'É como a ART', titulo: 'TRT × **ART**', cards: [
+        { icone: 'badge', titulo: 'TRT', texto: 'Emitida pelo **técnico industrial**, no Sistema CFT/CRTs.' },
+        { icone: 'badge', titulo: 'ART', texto: 'Emitida pelo **engenheiro**, no Sistema Confea/Crea.' },
+      ], rodape: 'A finalidade é a mesma: **registrar o responsável técnico** pelo serviço.' },
+      { tipo: 'lista', kicker: 'Quando pedir', titulo: 'Quando a TRT\n**faz diferença**', tam: 96, itens: [
+        'Projetos elétricos e aumento de carga',
+        'Montagem de quadros e painéis de comando',
+        'Laudos, vistorias e manutenções',
+        'Quando a **concessionária, prefeitura, condomínio ou seguradora** pedem',
+      ] },
+      { tipo: 'cta', kicker: 'Na EB é assim', titulo: 'Serviço com\n**responsabilidade**', paras: ['Emitimos a **TRT** dos projetos e serviços executados. Você sabe exatamente quem responde pelo trabalho.'] },
+    ],
+  },
 ];

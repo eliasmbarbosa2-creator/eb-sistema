@@ -52,8 +52,8 @@ export const CONTEUDO_PADRAO: ConteudoSite =
       "texto": "Instalações conforme a NBR 5410"
     },
     {
-      "icone": "badge",
-      "texto": "TRT emitida no CFT"
+      "icone": "doc",
+      "texto": "Orçamento detalhado por escrito"
     },
     {
       "icone": "clock",
@@ -71,11 +71,11 @@ export const CONTEUDO_PADRAO: ConteudoSite =
       "icone": "prj",
       "titulo": "Projetos elétricos",
       "nome": "Projeto elétrico",
-      "texto": "Projeto completo para aprovação na concessionária e para a execução, com responsabilidade técnica.",
+      "texto": "Projeto elétrico completo para a execução, com cargas e circuitos dimensionados.",
       "itens": [
         "Residencial, comercial e predial",
         "Quadro de cargas e divisão de circuitos (NBR 5410)",
-        "Diagrama unifilar, memorial e TRT"
+        "Diagrama unifilar e memorial descritivo"
       ]
     },
     {
@@ -138,8 +138,8 @@ export const CONTEUDO_PADRAO: ConteudoSite =
     },
     {
       "icone": "badge",
-      "titulo": "Responsabilidade técnica",
-      "texto": "Profissional técnico registrado no CFT, com TRT dos serviços executados."
+      "titulo": "Formação técnica",
+      "texto": "Técnico em Eletrotécnica: cada serviço pensado e executado seguindo a NBR 5410."
     }
   ],
   "etapasTitulo": "Como funciona",
@@ -158,16 +158,12 @@ export const CONTEUDO_PADRAO: ConteudoSite =
     },
     {
       "titulo": "Execução",
-      "texto": "Serviço feito conforme a NBR 5410, com TRT e garantia."
+      "texto": "Serviço feito conforme a NBR 5410, com garantia."
     }
   ],
   "faqTitulo": "Perguntas que os clientes sempre fazem",
   "faqTexto": "Não achou a sua? Mande pelo WhatsApp.",
   "faq": [
-    {
-      "pergunta": "A EB emite TRT?",
-      "resposta": "Sim. Como técnico em eletrotécnica registrado no CFT, emito a TRT (Termo de Responsabilidade Técnica) dos projetos e serviços. Ela é pedida por concessionárias, condomínios e prefeituras."
-    },
     {
       "pergunta": "Preciso de projeto para aumentar a carga ou trocar o padrão?",
       "resposta": "Na maioria das concessionárias, o aumento de carga e a mudança de monofásico para bifásico ou trifásico exigem solicitação formal e, conforme a potência, projeto elétrico. Na visita técnica eu verifico o que a sua concessionária exige."

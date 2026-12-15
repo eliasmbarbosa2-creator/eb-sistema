@@ -1,5 +1,7 @@
 # Instagram da EB: legendas, hashtags e calendário
 
+> **Atenção:** o nome da empresa e o calendário serão refeitos quando o nome novo for escolhido. Nada aqui menciona CFT ou TRT até o registro no CRT-MG sair.
+
 As artes estão em `instagram/posts/` (posts 1080×1350) e `instagram/destaques/` (capas 1080×1920 e foto de perfil).
 Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node instagram/gerar/gerar.mjs`.
 
@@ -16,7 +18,7 @@ Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node
    ```
    ⚡ Projetos elétricos, quadros de comando e instalações
    🏠 Residencial · 🏪 Comercial · 🏭 Industrial
-   📍 Sua Cidade – UF | TRT
+   📍 Santa Luzia – MG · Atendo todo o estado
    👇 Peça seu orçamento
    ```
 5. **Link:** `https://eb-instalacoes-eletrica.vercel.app` e botão de contato **WhatsApp**.
@@ -35,7 +37,7 @@ Sou técnico em eletrotécnica e trabalho com:
 🔹 Quadros de comando e partida de motores
 🔹 Instalações e reformas: troca de quadro, tomadas, chuveiros e iluminação
 
-Atendo residências, comércios e indústrias, sempre seguindo a NBR 5410, com quadro identificado, orçamento por escrito e TRT dos serviços.
+Atendo residências, comércios e indústrias, sempre seguindo a NBR 5410, com quadro identificado e orçamento por escrito.
 
 Por aqui vou mostrar trabalhos reais e dicas para deixar a sua instalação mais segura. Siga o perfil e ative as notificações!
 
@@ -52,7 +54,7 @@ Como funciona o atendimento da EB? Simples, em 4 etapas 👇
 1️⃣ Pedido: você conta o que precisa pelo WhatsApp, pelo site ou por direct. Fotos ajudam muito!
 2️⃣ Visita técnica: avalio a instalação e o local no dia combinado. Em serviços simples, dá para orçar só pelas fotos.
 3️⃣ Orçamento: você recebe a proposta em PDF com materiais, mão de obra, prazo e pagamento, e pode aprovar online.
-4️⃣ Execução: serviço conforme a NBR 5410, quadro identificado, teste final e local limpo. Com TRT e garantia.
+4️⃣ Execução: serviço conforme a NBR 5410, quadro identificado, teste final e local limpo. Com garantia do serviço.
 
 Retorno em até 1 dia útil. Link na bio 📲
 
@@ -97,7 +99,9 @@ Reconheceu algum sinal? Faça uma avaliação antes que vire problema. Link na b
 #SobrecargaEletrica #SegurancaEletrica #Disjuntor #InstalacaoEletrica #CurtoCircuito #EletricistaSuaCidade #SuaCidade #DicaDeEletricista
 ```
 
-## Post 5 · Dica: o que é TRT (carrossel, 5 artes) — `posts/05-dicas-o-que-e-trt`
+## Post 5 · Dica: o que é TRT — **SÓ DEPOIS DO REGISTRO NO CRT-MG**
+
+A arte não é gerada por enquanto (está em `POSTS_DEPOIS_DO_REGISTRO`, no `gerar/conteudo.mjs`).
 
 ```
 Você sabe o que é TRT? 📄
@@ -134,7 +138,7 @@ Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
 ✅ Substituição do quadro de distribuição
 ✅ Instalação de DR e DPS
 ✅ Divisão e identificação dos circuitos
-✅ Teste final e emissão da TRT
+✅ Teste final de todos os circuitos
 
 Arraste para ver o resultado 👉
 Quer o mesmo na sua casa ou empresa? Orçamento pelo link da bio.
@@ -161,7 +165,7 @@ Ritmo: **2 posts por semana (terça e quinta, por volta das 19h)** + stories 3 v
 | **Qui 10/12** | **Post 4 Sobrecarga** | Story: caixa de perguntas "Dúvida sobre elétrica? Pergunte" |
 | Sáb 12/12 | Story | Responder as perguntas da caixinha → destaque *Dicas* |
 | **Ter 15/12** | **Reels curto (15–30 s):** apertando o botão "T" do DR | Gravado com o celular em pé. Legenda: "Você testa o DR da sua casa? Deveria, todo mês." |
-| **Qui 17/12** | **Post 5 TRT** | |
+| **Qui 17/12** | **Antes e depois** com outro trabalho | O post do TRT fica para depois do registro no CRT |
 | Sáb 19/12 | Story | Quadro de comando em montagem → destaque *Quadros* |
 | **Ter 22/12** | **Dica de Natal: pisca-pisca e extensões** | Foto de um benjamim cheio ou reels. Legenda abaixo |
 | Qui 24/12 | Story de boas festas | Sem post no feed |

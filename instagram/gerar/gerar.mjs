@@ -139,7 +139,7 @@ h1 em,h2 em,p em,li em,.aviso em,.cta-box em{font-style:normal;color:var(--ac2)}
 `;
 
 const topo = (i, n) => `<div class="topo"><div class="m"><img src="${MARCA}">EB Instalações Elétricas</div>${n > 1 ? `<div class="pag">${String(i).padStart(2, '0')}/${String(n).padStart(2, '0')}</div>` : ''}</div>`;
-const rodape = (ultimo) => `<div class="rodape"><span>Técnico em Eletrotécnica · <b>Responsável técnico com TRT</b></span>${ultimo ? '<span class="seta">Link na bio ↗</span>' : `<span class="seta">Arraste ${svg('setas', 34, 2.2).replace('M4 9h13l-3-3M20 15H7l3 3', 'M4 12h15M14 6l6 6-6 6')}</span>`}</div>`;
+const rodape = (ultimo) => `<div class="rodape"><span>Técnico em Eletrotécnica · <b>Instalações conforme a NBR 5410</b></span>${ultimo ? '<span class="seta">Link na bio ↗</span>' : `<span class="seta">Arraste ${svg('setas', 34, 2.2).replace('M4 9h13l-3-3M20 15H7l3 3', 'M4 12h15M14 6l6 6-6 6')}</span>`}</div>`;
 
 function slide(sl, i, n) {
   const ultimo = i === n;
