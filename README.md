@@ -43,8 +43,8 @@ A partir daí, cada atualização enviada ao GitHub é publicada automaticamente
 ### 3. Etapa 2: avisos e recuperação de senha (uma vez só)
 1. **Supabase → SQL Editor** (modo *Database*): rode `supabase/migrations/0002_avisos.sql`.
 2. **Supabase → Authentication → URL Configuration**:
-   - **Site URL:** `https://eb-instalacoes-eletrica.vercel.app`
-   - **Redirect URLs → Add URL:** `https://eb-instalacoes-eletrica.vercel.app/**`
+   - **Site URL:** `https://ebenergia.vercel.app`
+   - **Redirect URLs → Add URL:** `https://ebenergia.vercel.app/**`
 3. **Chave de serviço** (para o servidor enviar os avisos):
    Supabase → **Project Settings → API Keys** → copie a **service_role** (aba *Legacy API Keys*) ou a **Secret key**.
    Na Vercel, cadastre `SUPABASE_SERVICE_ROLE_KEY` com esse valor. **Nunca** use essa chave em variável que comece com `NEXT_PUBLIC_`.
@@ -92,10 +92,15 @@ No **Supabase → SQL Editor** (modo *Database*), rode `supabase/migrations/0008
 
 ### 11. Instagram no site
 1. No **Supabase → SQL Editor** (modo *Database*), rode `supabase/migrations/0009_instagram.sql`.
-2. No sistema, em **Dados da empresa**, preencha o campo **Instagram** (só o @, ex.: `@ebinstalacoes`) e salve.
+2. No sistema, em **Dados da empresa**, preencha o campo **Instagram** (só o @, ex.: `@ebenergia`) e salve.
 3. O ícone com o link aparece no rodapé e na seção de contato do site. Campo vazio = nada aparece.
 
-### 12. Nome novo: EB Energia
+### 12. Endereço novo: ebenergia.vercel.app
+O site agora é `https://ebenergia.vercel.app`. O endereço antigo (`eb-instalacoes-eletrica.vercel.app`) continua funcionando.
+- Vercel → projeto **eb-energia** → **Settings → Domains**: os dois endereços ficam ligados à Production.
+- Supabase → **Authentication → URL Configuration**: Site URL = endereço novo; Redirect URLs com os dois (`/**` no fim).
+
+### 13. Nome novo: EB Energia
 1. No sistema, em **Dados da empresa**, troque o **Nome da empresa** para `EB Energia` e salve. O site e as propostas usam esse nome.
 2. A logo do site (`public/marca/logo.png` e `logo-claro.png`) já é a da EB Energia. Para gerar de novo: `node instagram/gerar/logo.mjs`.
 

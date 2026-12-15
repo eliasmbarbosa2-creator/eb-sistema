@@ -4,7 +4,7 @@ import { salvarEmpresa, type Estado } from '../../acoes';
 
 const CAMPOS: [string, string, boolean?][] = [
   ['nome', 'Nome da empresa'], ['responsavel', 'Responsável técnico'], ['registro', 'Registro profissional (ex.: Técnico em Eletrotécnica · CFT nº …)', true],
-  ['telefone', 'Telefone / WhatsApp'], ['email', 'E-mail'], ['cidade', 'Cidade – UF'], ['regiao', 'Região atendida'], ['instagram', 'Instagram (só o @, ex.: @ebinstalacoes)'],
+  ['telefone', 'Telefone / WhatsApp'], ['email', 'E-mail'], ['cidade', 'Cidade – UF'], ['regiao', 'Região atendida'], ['instagram', 'Instagram (só o @, ex.: @ebenergia)'],
 ];
 
 export default function FormEmpresa({ inicial }: { inicial: Record<string, string> }) {

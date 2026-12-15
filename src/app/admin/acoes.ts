@@ -41,7 +41,7 @@ export async function salvarEmpresa(_: Estado, form: FormData): Promise<Estado> 
   if (!dados.nome) return { erro: 'O nome da empresa é obrigatório.' };
   const ig = String(form.get('instagram') ?? '').trim();
   const instagram = arrobaInstagram(ig);
-  if (ig && !instagram) return { erro: 'Instagram inválido. Use só o @, por exemplo: @ebinstalacoes' };
+  if (ig && !instagram) return { erro: 'Instagram inválido. Use só o @, por exemplo: @ebenergia' };
   const supabase = await supabaseServidor();
   const { error } = await supabase.from('empresa').upsert({ id: 1, ...dados, instagram, atualizado_em: new Date().toISOString() });
   if (error?.message?.includes('instagram')) {

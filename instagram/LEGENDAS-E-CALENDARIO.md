@@ -13,7 +13,7 @@ Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node
 
 ## Arrumar o perfil
 
-1. **Nome de usuário** (Editar perfil): tente `ebenergia`, `eb.energia`, `ebenergia.oficial` ou `ebenergia.mg`.
+1. **Nome de usuário:** `@ebenergia` ✅
 2. **Nome:** `EB Energia | Eletricista BH` (máx. 30 caracteres). O campo nome entra na busca, e "eletricista BH" é o que o cliente digita. O subtítulo vai na 1ª linha da bio.
 3. **Categoria:** *Eletricista* ou *Serviço de eletricidade*. Tire o "Perfil gerado por IA", se foi marcado.
 4. **Foto de perfil:** `marca/perfil-fundo-escuro.png` (combina com as artes) ou `marca/perfil-fundo-claro.png`.
@@ -24,7 +24,7 @@ Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node
    🏠 Residencial · Comercial · Industrial
    📍 BH e região · Orçamento 👇
    ```
-6. **Link:** `https://eb-instalacoes-eletrica.vercel.app` (sem o `/%23` no fim) e botão de contato **WhatsApp**.
+6. **Link:** `https://ebenergia.vercel.app` (título: *Site e orçamento*) e botão de contato **WhatsApp**.
 7. **Endereço:** não mostre endereço; a bio já diz "Belo Horizonte e região".
 8. **Destaques:** poste cada capa (`destaques/destaque-*.png`) como story, adicione ao destaque e escolha a capa. Nomes: *Trabalhos*, *Quadros*, *Dicas*, *Orçamento*.
 9. Apague ou arquive o post antigo com a logo "Instalações Elétricas".
