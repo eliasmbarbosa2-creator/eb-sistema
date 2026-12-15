@@ -54,7 +54,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}
 .hero-logo{width:100%;max-width:340px;height:auto;justify-self:center}
 .foot .fb{display:flex;align-items:center;gap:10px}
 .foot .fb img{height:26px;width:auto}
-.doc-logo{height:64px;width:auto;flex:none}
+.doc-logo{height:84px;width:auto;flex:none}
 .doc-id{display:flex;gap:14px;align-items:center}
 .brand svg{color:var(--accent);flex:none}
 .mode{display:flex;background:var(--sunk);border-radius:999px;padding:3px;flex:none}

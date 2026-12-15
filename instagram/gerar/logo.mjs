@@ -49,8 +49,8 @@ for (const v of ['escura', 'clara']) {
   // Foto de perfil 1080x1080 (a logo cabe inteira no círculo do Instagram)
   await foto(pagina(`<div class="perfil">${logo(v)}</div>`, COR[v].fundo), join(SAIDA, `perfil-fundo-${v === 'clara' ? 'escuro' : 'claro'}.png`), {});
 }
-// Logos do site (mesma resolução de antes, 1x)
-await foto(pagina(logo('escura'), 'transparent'), join(RAIZ, 'public/marca/logo.png'), { recorte: true });
-await foto(pagina(logo('clara'), 'transparent'), join(RAIZ, 'public/marca/logo-claro.png'), { recorte: true });
+// Logos do site, das propostas e do PDF: com subtítulo, 2x para ficar nítido
+await foto(pagina(logo('escura', true), 'transparent'), join(RAIZ, 'public/marca/logo.png'), { recorte: true, escala: 2 });
+await foto(pagina(logo('clara', true), 'transparent'), join(RAIZ, 'public/marca/logo-claro.png'), { recorte: true, escala: 2 });
 await browser.close();
 console.log('ok logos');

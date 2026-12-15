@@ -24,7 +24,7 @@ export async function gerarPDF(d: DadosProposta): Promise<Blob> {
   let y = 20, n = 1, X = MG;
   const fim = () => { y = (doc as unknown as { lastAutoTable: { finalY: number } }).lastAutoTable.finalY; };
 
-  if (LG) { const h = 22, w = h * LG.r; doc.addImage(LG.data, 'PNG', MG, y - 9, w, h); X = MG + w + 5; }
+  if (LG) { const h = 24, w = h * LG.r; doc.addImage(LG.data, 'PNG', MG, y - 10, w, h); X = MG + w + 5; }
   doc.setTextColor(...INK); doc.setFont('helvetica', 'bold'); doc.setFontSize(17); doc.text(P(E.nome), X, y);
   doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor(...MU);
   doc.text(P([E.responsavel, E.registro].filter(Boolean).join(' · ')), X, y + 5.5);
