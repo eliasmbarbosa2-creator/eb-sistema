@@ -30,7 +30,7 @@ Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node
 9. Apague ou arquive o post antigo com a logo "Instalações Elétricas".
 10. No sistema: **Dados da empresa** → Nome `EB Energia`, Instagram com o @ novo → Salvar.
 
-Hashtags locais usadas nas legendas: #EletricistaBH #BeloHorizonte #BHeRegiao. Em post de trabalho feito em outra cidade, acrescente a cidade (ex.: #Contagem, #SantaLuziaMG, #Betim).
+O Instagram aceita no máximo **5 hashtags** por post. Padrão: 2 locais (#EletricistaBH #BeloHorizonte) + 3 do assunto. Em post de trabalho feito em outra cidade, troque #BeloHorizonte pela cidade (ex.: #Contagem, #SantaLuziaMG, #Betim).
 
 ---
 
@@ -52,7 +52,7 @@ Por aqui vou mostrar trabalhos reais e dicas para deixar a sua instalação mais
 
 📲 Orçamento pelo WhatsApp ou pelo site: link na bio.
 
-#EletricistaBH #BeloHorizonte #BHeRegiao #InstalacoesEletricas #Eletricista #ProjetoEletrico #QuadroDeComando #Eletrotecnica #SegurancaEletrica
+#EletricistaBH #BeloHorizonte #InstalacoesEletricas #ProjetoEletrico #QuadroDeComando
 ```
 
 ## Post 2 · Como funciona o atendimento (carrossel, 6 artes) — `posts/02-como-funciona-o-atendimento`
@@ -67,7 +67,7 @@ Como funciona o atendimento da EB Energia? Simples, em 4 etapas 👇
 
 Peça o seu orçamento pelo link na bio 📲
 
-#EletricistaBH #BeloHorizonte #BHeRegiao #OrcamentoEletrico #Eletricista #InstalacaoEletrica #ReformaEletrica
+#EletricistaBH #BeloHorizonte #OrcamentoEletrico #InstalacaoEletrica #ReformaEletrica
 ```
 
 ## Post 3 · Dica: DR no quadro (carrossel, 7 artes) — `posts/03-dicas-dr-no-quadro`
@@ -86,7 +86,7 @@ O DR (Dispositivo Diferencial Residual) é o equipamento que protege as PESSOAS 
 Salve este post 🔖 e mande para quem precisa ver.
 Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 
-#DR #DispositivoDR #NBR5410 #SegurancaEletrica #ChoqueEletrico #QuadroDeDistribuicao #EletricistaBH #BeloHorizonte #BHeRegiao #DicaDeEletricista
+#EletricistaBH #BeloHorizonte #DR #SegurancaEletrica #NBR5410
 ```
 
 ## Post 4 · Dica: instalação sobrecarregada (carrossel, 6 artes) — `posts/04-dicas-instalacao-sobrecarregada`
@@ -105,7 +105,7 @@ Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 
 Reconheceu algum sinal? Faça uma avaliação antes que vire problema. Link na bio 📲
 
-#SobrecargaEletrica #SegurancaEletrica #Disjuntor #InstalacaoEletrica #CurtoCircuito #EletricistaBH #BeloHorizonte #BHeRegiao #DicaDeEletricista
+#EletricistaBH #BeloHorizonte #SobrecargaEletrica #SegurancaEletrica #InstalacaoEletrica
 ```
 
 ## Post 5 · Dica: o que é TRT — **SÓ DEPOIS DO REGISTRO NO CRT-MG**
@@ -127,7 +127,7 @@ Quando faz diferença:
 
 Na EB, os serviços saem com TRT. Você sabe exatamente quem responde pelo trabalho.
 
-#TRT #CFT #TecnicoEmEletrotecnica #ProjetoEletrico #ResponsabilidadeTecnica #EletricistaBH #BeloHorizonte #BHeRegiao
+#EletricistaBH #BeloHorizonte #TRT #ProjetoEletrico #TecnicoEmEletrotecnica
 ```
 
 ## Post 6 · Antes e depois (modelo) — `posts/06-modelo-antes-e-depois`
@@ -152,7 +152,7 @@ Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
 Arraste para ver o resultado 👉
 Quer o mesmo na sua casa ou empresa? Orçamento pelo link da bio.
 
-#AntesEDepois #QuadroDeDistribuicao #QuadroEletrico #EletricistaBH #BeloHorizonte #BHeRegiao #InstalacoesEletricas
+#EletricistaBH #BeloHorizonte #AntesEDepois #QuadroEletrico #InstalacoesEletricas
 ```
 
 Peça licença ao cliente antes de postar e não mostre número da casa, placa de carro ou rosto.
@@ -190,7 +190,7 @@ Pisca-pisca, árvore e luzes na varanda? 🎄 Cuidado com a sobrecarga!
 
 Boas festas com segurança! ⚡
 
-#NatalSeguro #PiscaPisca #SegurancaEletrica #EletricistaBH #BeloHorizonte #BHeRegiao
+#EletricistaBH #BeloHorizonte #NatalSeguro #PiscaPisca #SegurancaEletrica
 ```
 
 ### Rotina rápida
