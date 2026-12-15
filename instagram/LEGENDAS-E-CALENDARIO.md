@@ -21,9 +21,8 @@ Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node
    ```
    ⚡ Projetos e Instalações Elétricas
    👷 Elias Barbosa · Técnico em Eletrotécnica
-   🏠 Residencial · 🏪 Comercial · 🏭 Industrial
-   📍 Belo Horizonte e região · Atendo todo MG
-   👇 Peça seu orçamento
+   🏠 Residencial · Comercial · Industrial
+   📍 BH e região · Orçamento 👇
    ```
 6. **Link:** `https://eb-instalacoes-eletrica.vercel.app` (sem o `/%23` no fim) e botão de contato **WhatsApp**.
 7. **Endereço:** não mostre endereço; a bio já diz "Belo Horizonte e região".
