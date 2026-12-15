@@ -39,7 +39,7 @@ Hashtags locais usadas nas legendas: #EletricistaBH #BeloHorizonte #BHeRegiao. E
 ```
 EB Energia: projetos e instalações elétricas em BH e região ⚡
 
-Sou o Elias Barbosa, técnico em eletrotécnica. Cada circuito é calculado: cabo, disjuntor e proteções na medida certa para a carga do seu imóvel, conforme a NBR 5410.
+Sou o Elias Barbosa, técnico em eletrotécnica. Formação técnica, anos de atuação na UFMG e experiência em obras: a prática de quem conhece a norma e sabe como ela funciona no dia a dia.
 
 Trabalho com:
 🔹 Projetos elétricos: quadro de cargas e divisão de circuitos
