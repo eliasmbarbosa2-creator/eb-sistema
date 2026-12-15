@@ -38,7 +38,7 @@ export const POSTS = [
       { tipo: 'etapa', n: 1, total: 4, icone: 'chat', titulo: 'Pedido', paras: ['Você conta o que precisa pelo **WhatsApp**, pelo **formulário do site** ou por mensagem aqui no Instagram.', 'Fotos do local e do quadro ajudam muito.'] },
       { tipo: 'etapa', n: 2, total: 4, icone: 'casa', titulo: 'Visita técnica', paras: ['No dia combinado, avalio a instalação, as cargas e o local.', 'Em serviços simples, dá para orçar **só pelas fotos**.'] },
       { tipo: 'etapa', n: 3, total: 4, icone: 'doc', titulo: 'Orçamento', paras: ['Você recebe a proposta em **PDF**, com materiais, mão de obra, prazo e forma de pagamento.', 'Pode aprovar **online**, pelo link da proposta.'] },
-      { tipo: 'etapa', n: 4, total: 4, icone: 'ferramenta', titulo: 'Execução', paras: ['Serviço feito conforme a **NBR 5410**, com quadro identificado, teste final e local limpo.', 'Com **garantia** do serviço.'] },
+      { tipo: 'etapa', n: 4, total: 4, icone: 'ferramenta', titulo: 'Execução', paras: ['Serviço feito conforme a **NBR 5410**, com quadro identificado e local limpo.', 'Com **garantia** do serviço.'] },
       { tipo: 'cta', kicker: 'Vamos começar?', titulo: 'Peça o seu\n**orçamento**' },
     ],
   },

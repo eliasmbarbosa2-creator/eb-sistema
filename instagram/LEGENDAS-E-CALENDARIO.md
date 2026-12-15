@@ -34,7 +34,7 @@ Hashtags locais usadas nas legendas: #EletricistaBH #BeloHorizonte #BHeRegiao. E
 
 ---
 
-## Post 1 · Apresentação (carrossel, 3 artes) — `posts/01-apresentacao`
+## Post 1 · Apresentação (carrossel, 6 artes) — `posts/01-apresentacao`
 
 ```
 EB Energia: projetos e instalações elétricas em BH e região ⚡
@@ -58,12 +58,12 @@ Por aqui vou mostrar trabalhos reais e dicas para deixar a sua instalação mais
 ## Post 2 · Como funciona o atendimento (carrossel, 6 artes) — `posts/02-como-funciona-o-atendimento`
 
 ```
-Como funciona o atendimento da EB? Simples, em 4 etapas 👇
+Como funciona o atendimento da EB Energia? Simples, em 4 etapas 👇
 
 1️⃣ Pedido: você conta o que precisa pelo WhatsApp, pelo site ou por direct. Fotos ajudam muito!
 2️⃣ Visita técnica: avalio a instalação e o local no dia combinado. Em serviços simples, dá para orçar só pelas fotos.
 3️⃣ Orçamento: você recebe a proposta em PDF com materiais, mão de obra, prazo e pagamento, e pode aprovar online.
-4️⃣ Execução: serviço conforme a NBR 5410, quadro identificado, teste final e local limpo. Com garantia do serviço.
+4️⃣ Execução: serviço conforme a NBR 5410, quadro identificado e local limpo. Com garantia do serviço.
 
 Peça o seu orçamento pelo link na bio 📲
 
