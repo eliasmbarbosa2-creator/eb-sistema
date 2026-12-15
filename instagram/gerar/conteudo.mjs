@@ -7,7 +7,7 @@ export const POSTS = [
         sub: 'Projetos e instalações elétricas para casas, comércios e indústrias em **BH e região**.' },
       // Foto do Elias: coloque em instagram/fotos/elias.jpg (rosto bem iluminado, de uniforme ou no trabalho).
       { tipo: 'pessoa', foto: 'elias.jpg', kicker: 'Quem está por trás', titulo: 'Elias\n**Barbosa**',
-        paras: ['**Técnico em Eletrotécnica.**', 'Acompanho cada serviço de perto, **do orçamento à entrega**, com atenção à segurança e à norma.'] },
+        paras: ['Técnico em Eletrotécnica'] },
       { tipo: 'cards', kicker: 'O que fazemos', titulo: 'Do projeto à\n**execução**', tam: 100, cards: [
         { icone: 'prj', titulo: 'Projetos elétricos', texto: 'Quadro de cargas, divisão de circuitos e dimensionamento de cabos e disjuntores.' },
         { icone: 'qdc', titulo: 'Quadros de comando', texto: 'Montagem de painéis e partida de motores para comércio e indústria.' },
@@ -18,11 +18,10 @@ export const POSTS = [
         { icone: 'shop', titulo: 'Comercial', texto: 'Lojas, clínicas e escritórios: aumento de carga, circuitos trifásicos e iluminação.' },
         { icone: 'fab', titulo: 'Industrial', texto: 'Galpões e indústrias: partida de motores, painéis de comando e manutenção.' },
       ] },
-      { tipo: 'grade', kicker: 'Nossos compromissos', titulo: 'Segurança em\n**primeiro lugar**', tam: 84, cards: [
+      { tipo: 'cards', kicker: 'Nossos compromissos', titulo: 'Segurança em\n**primeiro lugar**', tam: 96, cards: [
         { icone: 'shield', titulo: 'NBR 5410', texto: 'Cabos, disjuntores, DR e DPS dimensionados para a carga real.' },
         { icone: 'list', titulo: 'Quadro identificado', texto: 'Você sabe o que cada disjuntor desliga.' },
         { icone: 'doc', titulo: 'Orçamento detalhado', texto: 'Materiais, mão de obra, prazo e pagamento, tudo em PDF.' },
-        { icone: 'check', titulo: 'Teste final', texto: 'Todos os circuitos testados antes da entrega.' },
       ] },
       { tipo: 'contato', kicker: 'Vamos conversar?', titulo: 'Peça o seu\n**orçamento**',
         itens: [
