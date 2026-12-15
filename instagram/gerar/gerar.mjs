@@ -169,14 +169,14 @@ function slide(sl, i, n) {
       return `<div class="s ${sl.recorte ? 'recorte' : ''}" style="padding:0"><div class="foto ${f ? '' : 'vazio'}" style="${f ? `background-image:url('${f}')` : ''}">${f ? '' : `<div class="ph">${svg('camera', 130, 1.3)}<span>Foto ${sl.selo === 'antes' ? 'do antes' : 'do depois'}<br>(vertical, 4:5)</span></div>`}</div>
         <div class="selo ${sl.selo}">${sl.selo}</div><img class="marca-f" src="${MARCA}">
         <div class="legenda-f">${sl.titulo ? `<h2>${rico(sl.titulo)}</h2>` : ''}${sl.texto ? `<p>${rico(sl.texto)}</p>` : ''}</div>
-        <div class="faixa"><span><b>EB Energia</b> · ${esc(sl.local ?? 'Santa Luzia – MG')}</span><span class="seta">${i === n ? 'Link na bio ↗' : 'Arraste →'}</span></div></div>`;
+        <div class="faixa"><span><b>EB Energia</b> · ${esc(sl.local ?? 'BH e região')}</span><span class="seta">${i === n ? 'Link na bio ↗' : 'Arraste →'}</span></div></div>`;
     }
     case 'lado': {
       const a = FOTO('antes.jpg'), d = FOTO('depois.jpg');
       const caixa = (f, t) => `<div style="${f ? `background-image:url('${f}')` : 'background:repeating-linear-gradient(45deg,#16232633 0 22px,#1d2c3033 22px 44px),#121C1F'}">${f ? '' : `<div class="foto"><div class="ph" style="font-size:32px">${svg('camera', 90, 1.3)}<span>Foto do ${t}</span></div></div>`}<div class="selo ${t}">${t}</div></div>`;
       return `<div class="s" style="padding:0"><div class="split">${caixa(a, 'antes')}${caixa(d, 'depois')}</div>
         <div class="legenda-f" style="bottom:150px"><h2>${rico(sl.titulo)}</h2><p>${rico(sl.texto)}</p></div>
-        <div class="faixa"><span><b>EB Energia</b> · ${esc(sl.local ?? 'Santa Luzia – MG')}</span><span class="seta">Arraste →</span></div></div>`;
+        <div class="faixa"><span><b>EB Energia</b> · ${esc(sl.local ?? 'BH e região')}</span><span class="seta">Arraste →</span></div></div>`;
     }
     default: throw new Error('tipo desconhecido ' + sl.tipo);
   }

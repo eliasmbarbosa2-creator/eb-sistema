@@ -20,16 +20,16 @@ Para mudar um texto das artes: edite `instagram/gerar/conteudo.mjs` e rode `node
    ```
    ⚡ Elias Barbosa · Técnico em Eletrotécnica
    🏠 Residencial · 🏪 Comercial · 🏭 Industrial
-   📍 Santa Luzia – MG · Atendo todo o estado
+   📍 Belo Horizonte e região · Atendo todo MG
    👇 Peça seu orçamento
    ```
 6. **Link:** `https://eb-instalacoes-eletrica.vercel.app` (sem o `/%23` no fim) e botão de contato **WhatsApp**.
-7. **Endereço:** se for a sua casa, mostre só a cidade.
+7. **Endereço:** não mostre endereço; a bio já diz "Belo Horizonte e região".
 8. **Destaques:** poste cada capa (`destaques/destaque-*.png`) como story, adicione ao destaque e escolha a capa. Nomes: *Trabalhos*, *Quadros*, *Dicas*, *Orçamento*.
 9. Apague ou arquive o post antigo com a logo "Instalações Elétricas".
 10. No sistema: **Dados da empresa** → Nome `EB Energia`, Instagram com o @ novo → Salvar.
 
-Hashtags locais usadas nas legendas: #SantaLuziaMG #EletricistaSantaLuzia #EletricistaBH #RegiaoMetropolitanaBH.
+Hashtags locais usadas nas legendas: #EletricistaBH #BeloHorizonte #BHeRegiao. Em post de trabalho feito em outra cidade, acrescente a cidade (ex.: #Contagem, #SantaLuziaMG, #Betim).
 
 ---
 
@@ -51,7 +51,7 @@ Por aqui vou mostrar trabalhos reais e dicas para deixar a sua instalação mais
 
 📲 Orçamento pelo WhatsApp ou pelo site: link na bio.
 
-#EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #InstalacoesEletricas #Eletricista #ProjetoEletrico #QuadroDeComando #Eletrotecnica #SegurancaEletrica
+#EletricistaBH #BeloHorizonte #BHeRegiao #InstalacoesEletricas #Eletricista #ProjetoEletrico #QuadroDeComando #Eletrotecnica #SegurancaEletrica
 ```
 
 ## Post 2 · Como funciona o atendimento (carrossel, 6 artes) — `posts/02-como-funciona-o-atendimento`
@@ -66,7 +66,7 @@ Como funciona o atendimento da EB? Simples, em 4 etapas 👇
 
 Retorno em até 1 dia útil. Link na bio 📲
 
-#EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #OrcamentoEletrico #Eletricista #InstalacaoEletrica #ReformaEletrica
+#EletricistaBH #BeloHorizonte #BHeRegiao #OrcamentoEletrico #Eletricista #InstalacaoEletrica #ReformaEletrica
 ```
 
 ## Post 3 · Dica: DR no quadro (carrossel, 7 artes) — `posts/03-dicas-dr-no-quadro`
@@ -85,7 +85,7 @@ O DR (Dispositivo Diferencial Residual) é o equipamento que protege as PESSOAS 
 Salve este post 🔖 e mande para quem precisa ver.
 Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 
-#DR #DispositivoDR #NBR5410 #SegurancaEletrica #ChoqueEletrico #QuadroDeDistribuicao #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #DicaDeEletricista
+#DR #DispositivoDR #NBR5410 #SegurancaEletrica #ChoqueEletrico #QuadroDeDistribuicao #EletricistaBH #BeloHorizonte #BHeRegiao #DicaDeEletricista
 ```
 
 ## Post 4 · Dica: instalação sobrecarregada (carrossel, 6 artes) — `posts/04-dicas-instalacao-sobrecarregada`
@@ -104,7 +104,7 @@ Seu quadro não tem DR? Chama no WhatsApp: link na bio.
 
 Reconheceu algum sinal? Faça uma avaliação antes que vire problema. Link na bio 📲
 
-#SobrecargaEletrica #SegurancaEletrica #Disjuntor #InstalacaoEletrica #CurtoCircuito #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #DicaDeEletricista
+#SobrecargaEletrica #SegurancaEletrica #Disjuntor #InstalacaoEletrica #CurtoCircuito #EletricistaBH #BeloHorizonte #BHeRegiao #DicaDeEletricista
 ```
 
 ## Post 5 · Dica: o que é TRT — **SÓ DEPOIS DO REGISTRO NO CRT-MG**
@@ -126,7 +126,7 @@ Quando faz diferença:
 
 Na EB, os serviços saem com TRT. Você sabe exatamente quem responde pelo trabalho.
 
-#TRT #CFT #TecnicoEmEletrotecnica #ProjetoEletrico #ResponsabilidadeTecnica #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH
+#TRT #CFT #TecnicoEmEletrotecnica #ProjetoEletrico #ResponsabilidadeTecnica #EletricistaBH #BeloHorizonte #BHeRegiao
 ```
 
 ## Post 6 · Antes e depois (modelo) — `posts/06-modelo-antes-e-depois`
@@ -138,7 +138,7 @@ As artes 02 e 03 estão com o espaço da foto vazio. Duas formas de usar:
 Dica de foto: mesmo ângulo e mesma distância no antes e no depois, celular em pé, quadro inteiro aparecendo, sem flash estourado.
 
 ```
-Antes e depois ⚡ Troca de quadro em [bairro], Santa Luzia.
+Antes e depois ⚡ Troca de quadro em [bairro], [cidade].
 
 Como estava: [fios soltos, sem DR, sem identificação…]
 Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
@@ -151,7 +151,7 @@ Como ficou: quadro novo, organizado, com DR, DPS e cada circuito identificado.
 Arraste para ver o resultado 👉
 Quer o mesmo na sua casa ou empresa? Orçamento pelo link da bio.
 
-#AntesEDepois #QuadroDeDistribuicao #QuadroEletrico #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH #InstalacoesEletricas
+#AntesEDepois #QuadroDeDistribuicao #QuadroEletrico #EletricistaBH #BeloHorizonte #BHeRegiao #InstalacoesEletricas
 ```
 
 Peça licença ao cliente antes de postar e não mostre número da casa, placa de carro ou rosto.
@@ -189,7 +189,7 @@ Pisca-pisca, árvore e luzes na varanda? 🎄 Cuidado com a sobrecarga!
 
 Boas festas com segurança! ⚡
 
-#NatalSeguro #PiscaPisca #SegurancaEletrica #EletricistaSantaLuzia #SantaLuziaMG #EletricistaBH
+#NatalSeguro #PiscaPisca #SegurancaEletrica #EletricistaBH #BeloHorizonte #BHeRegiao
 ```
 
 ### Rotina rápida

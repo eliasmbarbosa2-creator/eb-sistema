@@ -73,7 +73,7 @@ export const POSTS = [
   {
     pasta: '06-modelo-antes-e-depois',
     slides: [
-      { tipo: 'lado', titulo: 'Troca de **quadro**', texto: 'Residência · circuitos separados, DR e identificação', local: 'Santa Luzia – MG' },
+      { tipo: 'lado', titulo: 'Troca de **quadro**', texto: 'Residência · circuitos separados, DR e identificação', local: 'BH e região' },
       { tipo: 'foto', arquivo: 'antes.jpg', selo: 'antes', titulo: 'Como estava', texto: 'Fios soltos, sem DR e sem identificação dos circuitos.' },
       { tipo: 'foto', arquivo: 'depois.jpg', selo: 'depois', titulo: 'Como ficou', texto: 'Quadro novo, organizado, com DR, DPS e circuitos etiquetados.' },
       { tipo: 'lista', kicker: 'O que foi feito', titulo: 'Serviço\n**executado**', tam: 96, itens: [
@@ -89,8 +89,8 @@ export const POSTS = [
     // Molduras com a área da foto transparente: para montar no Canva com fotos novas.
     pasta: '07-molduras-antes-e-depois',
     slides: [
-      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'antes', titulo: '', texto: '', local: 'Santa Luzia – MG' },
-      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'depois', titulo: '', texto: '', local: 'Santa Luzia – MG' },
+      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'antes', titulo: '', texto: '', local: 'BH e região' },
+      { tipo: 'foto', recorte: true, arquivo: '_', selo: 'depois', titulo: '', texto: '', local: 'BH e região' },
     ],
   },
 ];
