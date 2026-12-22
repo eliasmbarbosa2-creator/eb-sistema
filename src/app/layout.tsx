@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: 'Projetos elétricos, quadros de comando e instalações elétricas residenciais, comerciais e industriais, conforme a NBR 5410.',
   // Ícone e nome quando o site é instalado na tela do celular (o sistema tem os seus próprios).
   manifest: '/site/eb-site.webmanifest',
-  icons: { apple: '/site/icone-180.png' },
+  icons: { icon: [{ url: '/site/icone-192.png', type: 'image/png' }], apple: '/site/icone-180.png' },
   appleWebApp: { capable: true, title: 'EB Energia', statusBarStyle: 'default' },
 };
 

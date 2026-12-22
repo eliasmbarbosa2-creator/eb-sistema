@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
   manifest: '/app/eb.webmanifest', // só as páginas do sistema apontam para o app instalável
   appleWebApp: { capable: true, title: 'EB Sistema', statusBarStyle: 'black-translucent' },
-  icons: { apple: '/app/icone-192.png' },
+  icons: { icon: [{ url: '/app/icone-192.png', type: 'image/png' }], apple: '/app/icone-192.png' },
 };
 export const dynamic = 'force-dynamic';
 

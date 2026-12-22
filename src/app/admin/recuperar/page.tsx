@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import FormRecuperar from './FormRecuperar';
 
 export const metadata: Metadata = { title: 'Recuperar senha', robots: { index: false, follow: false },
-  manifest: '/app/eb.webmanifest', icons: { apple: '/app/icone-192.png' }, appleWebApp: { capable: true, title: 'EB Sistema' } };
+  manifest: '/app/eb.webmanifest', icons: { icon: [{ url: '/app/icone-192.png', type: 'image/png' }], apple: '/app/icone-192.png' }, appleWebApp: { capable: true, title: 'EB Sistema' } };
 
 export default async function Recuperar({ searchParams }: { searchParams: Promise<{ link?: string }> }) {
   const { link } = await searchParams;
