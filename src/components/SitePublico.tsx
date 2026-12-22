@@ -141,8 +141,8 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
               <h2>{T.contatoTitulo}</h2>
               <p>{T.contatoTexto}</p>
               <div className="cinfo">
-                {E.telefone && <div><div className="k">Telefone e WhatsApp</div><div className="v">{E.telefone}</div></div>}
-                {E.email && <div><div className="k">E-mail</div><div className="v">{E.email}</div></div>}
+                {E.telefone && <div><div className="k">Telefone e WhatsApp</div>{wa ? <a className="v ig-l" href={wa} target="_blank" rel="noopener"><Icone nome="wa" tamanho={18} /> {E.telefone}</a> : <div className="v">{E.telefone}</div>}</div>}
+                {E.email && <div><div className="k">E-mail</div><a className="v ig-l" href={`mailto:${E.email}`}><Icone nome="mail" tamanho={18} /> {E.email}</a></div>}
                 {ig && <div><div className="k">Instagram</div><a className="v ig-l" href={ig} target="_blank" rel="noopener"><Icone nome="ig" tamanho={18} /> @{E.instagram}</a></div>}
                 {E.regiao && <div><div className="k">Região atendida</div><div>{E.regiao}</div></div>}
               </div>
@@ -163,7 +163,8 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
             {E.registro && <span>{E.registro}</span>}{E.cidade && <span>{E.cidade}</span>}
           </div>
           <div className="fcol"><b>Serviços</b>{T.servicos.map((s, i) => <BotaoPedir key={i} className="link fl" servico={s.nome || s.titulo}>{s.titulo}</BotaoPedir>)}</div>
-          <div className="fcol"><b>Contato</b>{E.telefone && <span className="mono">{E.telefone}</span>}{E.email && <span>{E.email}</span>}
+          <div className="fcol"><b>Contato</b>{E.telefone && (wa ? <a className="ig-l mono" href={wa} target="_blank" rel="noopener" aria-label={`WhatsApp ${E.telefone}`}><Icone nome="wa" tamanho={18} /> {E.telefone}</a> : <span className="mono">{E.telefone}</span>)}
+            {E.email && <a className="ig-l" href={`mailto:${E.email}`} aria-label={`E-mail ${E.email}`}><Icone nome="mail" tamanho={18} /> {E.email}</a>}
             {ig && <a className="ig-l" href={ig} target="_blank" rel="noopener" aria-label={`Instagram @${E.instagram}`}><Icone nome="ig" tamanho={18} /> @{E.instagram}</a>}</div>
         </div>
         <div className="foot-b">© {new Date().getFullYear()} {E.nome}</div>
