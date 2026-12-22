@@ -603,3 +603,17 @@ html{scroll-behavior:smooth}
 .hor{display:grid;grid-template-columns:minmax(0,1.3fr) 64px minmax(0,1fr) minmax(0,1fr) 28px;gap:6px;align-items:center}
 .hor-dia{text-transform:capitalize}
 @media (max-width:560px){.hor{grid-template-columns:1fr 1fr 64px}.hor input[type=date]{grid-column:1/3}.hor-dia{grid-column:3;grid-row:1;font-size:.78rem}.hor .x{justify-self:center}}
+
+/* faixa de contatos no topo do site */
+.topbar{background:var(--hero-bg);color:var(--hero-muted);font-size:.82rem}
+.topbar-in{display:flex;align-items:center;gap:6px 22px;flex-wrap:wrap;max-width:1280px;margin:0 auto;padding-block:7px}
+.topbar a{display:inline-flex;align-items:center;gap:6px;color:var(--hero-ink);text-decoration:none;min-width:0}
+.topbar a:hover{color:var(--hero-accent)}
+.topbar svg{color:var(--hero-accent);flex:none}
+.tb-reg{margin-left:auto}
+.top-wa{padding:7px 12px;font-size:.88rem;flex:none}
+@media (max-width:760px){
+  .topbar-in{justify-content:space-between;gap:6px 14px}
+  .topbar a .tb-txt,.tb-reg{display:none}
+  .top-wa{display:none} /* no celular a barra de baixo já tem o WhatsApp */
+}

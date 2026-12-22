@@ -22,6 +22,14 @@ export async function carregarSitePublico(): Promise<{ empresa: Empresa; conteud
   return { empresa: { ...EMPRESA_PADRAO, ...(empresa ?? {}) }, conteudo: mesclarConteudo(site?.conteudo) };
 }
 
+/** Mostra o telefone como (31) 98244-7810; se não reconhecer o formato, devolve como foi digitado. */
+export function formatarTelefone(t: string) {
+  const d = t.replace(/\D/g, '').replace(/^55(?=\d{10,11}$)/, '');
+  if (d.length === 11) return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+  if (d.length === 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
+  return t;
+}
+
 export function linkWhatsApp(telefone: string, nomeEmpresa: string) {
   let d = telefone.replace(/\D/g, '');
   if (d.length >= 10 && d.length <= 11) d = '55' + d;

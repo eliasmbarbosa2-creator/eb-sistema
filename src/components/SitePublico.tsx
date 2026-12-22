@@ -1,5 +1,5 @@
 import type { Empresa, Trabalho } from '@/lib/dados-publicos';
-import { linkWhatsApp, linkInstagram, urlFoto } from '@/lib/dados-publicos';
+import { linkWhatsApp, linkInstagram, urlFoto, formatarTelefone } from '@/lib/dados-publicos';
 import type { ConteudoSite } from '@/lib/conteudo';
 import { Icone } from '@/lib/icones';
 import FormPedido from '@/components/FormPedido';
@@ -14,10 +14,21 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
   const curto = E.nome.split(' ')[0];
   const wa = E.telefone ? linkWhatsApp(E.telefone, E.nome) : null;
   const ig = E.instagram ? linkInstagram(E.instagram) : null;
+  const tel = formatarTelefone(E.telefone);
 
   return (
     <>
       {previa}
+      {(wa || E.email || ig) && (
+        <div className="topbar">
+          <div className="topbar-in gut">
+            {wa && <a href={wa} target="_blank" rel="noopener" aria-label={`WhatsApp ${E.telefone}`}><Icone nome="wa" tamanho={16} /><span className="mono">{tel}</span></a>}
+            {E.email && <a href={`mailto:${E.email}`} aria-label={`E-mail ${E.email}`}><Icone nome="mail" tamanho={16} /><span className="tb-txt">{E.email}</span></a>}
+            {ig && <a href={ig} target="_blank" rel="noopener" aria-label={`Instagram @${E.instagram}`}><Icone nome="ig" tamanho={16} /><span className="tb-txt">@{E.instagram}</span></a>}
+            {E.regiao && <span className="tb-reg">{E.regiao}</span>}
+          </div>
+        </div>
+      )}
       <header className="top">
         <div className="top-in gut">
           <a className="brand" href="#">
@@ -31,6 +42,7 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
             {T.faq.length > 0 && <a href="#duvidas">Dúvidas</a>}
             <a href="#contato">Contato</a>
           </nav>
+          {wa && <a className="btn btn-wa top-wa" href={wa} target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><Icone nome="wa" tamanho={18} /><span>WhatsApp</span></a>}
         </div>
       </header>
 
@@ -141,7 +153,7 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
               <h2>{T.contatoTitulo}</h2>
               <p>{T.contatoTexto}</p>
               <div className="cinfo">
-                {E.telefone && <div><div className="k">Telefone e WhatsApp</div>{wa ? <a className="v ig-l" href={wa} target="_blank" rel="noopener"><Icone nome="wa" tamanho={18} /> {E.telefone}</a> : <div className="v">{E.telefone}</div>}</div>}
+                {E.telefone && <div><div className="k">Telefone e WhatsApp</div>{wa ? <a className="v ig-l" href={wa} target="_blank" rel="noopener"><Icone nome="wa" tamanho={18} /> {tel}</a> : <div className="v">{tel}</div>}</div>}
                 {E.email && <div><div className="k">E-mail</div><a className="v ig-l" href={`mailto:${E.email}`}><Icone nome="mail" tamanho={18} /> {E.email}</a></div>}
                 {ig && <div><div className="k">Instagram</div><a className="v ig-l" href={ig} target="_blank" rel="noopener"><Icone nome="ig" tamanho={18} /> @{E.instagram}</a></div>}
                 {E.regiao && <div><div className="k">Região atendida</div><div>{E.regiao}</div></div>}
@@ -163,7 +175,7 @@ export default function SitePublico({ empresa: E, conteudo: T, trabalhos, previa
             {E.registro && <span>{E.registro}</span>}{E.cidade && <span>{E.cidade}</span>}
           </div>
           <div className="fcol"><b>Serviços</b>{T.servicos.map((s, i) => <BotaoPedir key={i} className="link fl" servico={s.nome || s.titulo}>{s.titulo}</BotaoPedir>)}</div>
-          <div className="fcol"><b>Contato</b>{E.telefone && (wa ? <a className="ig-l mono" href={wa} target="_blank" rel="noopener" aria-label={`WhatsApp ${E.telefone}`}><Icone nome="wa" tamanho={18} /> {E.telefone}</a> : <span className="mono">{E.telefone}</span>)}
+          <div className="fcol"><b>Contato</b>{E.telefone && (wa ? <a className="ig-l mono" href={wa} target="_blank" rel="noopener" aria-label={`WhatsApp ${E.telefone}`}><Icone nome="wa" tamanho={18} /> {tel}</a> : <span className="mono">{tel}</span>)}
             {E.email && <a className="ig-l" href={`mailto:${E.email}`} aria-label={`E-mail ${E.email}`}><Icone nome="mail" tamanho={18} /> {E.email}</a>}
             {ig && <a className="ig-l" href={ig} target="_blank" rel="noopener" aria-label={`Instagram @${E.instagram}`}><Icone nome="ig" tamanho={18} /> @{E.instagram}</a>}</div>
         </div>
